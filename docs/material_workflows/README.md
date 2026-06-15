@@ -12,6 +12,26 @@ Current files:
 - `normal_to_height.md` - Java PBR normal-map interpretation and blocky height recovery workflow.
 - `wood_planks.md` - oak and other plank-family workflows.
 - `ice.md` - ice, packed ice, and blue ice workflow notes.
+- `../material_briefs/` - generated scaffold material briefs for every current workset texture.
+- `../oak_planks_fresh_session_prompt.md` - handoff prompt for continuing the current oak planks Substance graph.
+
+## Material Brief Framework
+
+Use `docs/material_briefs/README.md` as the index for texture-specific setup
+documents. Each `docs/material_briefs/textures/<slug>.md` file starts as
+`Status: scaffold` and should be updated as the texture moves through research,
+graph planning, Substance authoring, preview, export, and manual review.
+
+The scaffold files are generated from `work/texture_workset/_manifest.csv` with:
+
+```powershell
+.\tools\generate_material_briefs.ps1
+```
+
+Do not treat scaffold category assignments as final art direction. They are
+starting points for planning; each texture still needs vanilla reference checks,
+real material reference notes, and category-specific graph decisions before
+authoring.
 
 When a workflow proves useful on one block, move it here before applying it to a full family.
 

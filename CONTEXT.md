@@ -54,6 +54,7 @@ Visual target:
 Resolution guidance:
 - 128x128 keeps the stronger pixel-art style but can hide subtle PBR work.
 - 256x256 allows fine cracks, scratches, pores, bevels, roughness changes, and more visible PBR.
+- Ignore the PDF's 128/256 texture-size restriction as a hard production constraint for this workspace. Treat it as a style/detail comparison only.
 - 1024x1024 is the current workspace authoring target so Substance graphs have enough pixel density for masks, bevels, grain, and scratches. Export/downscale later if a texture reads too realistic, too noisy, or too expensive.
 
 Substance Designer workflow implied by the guide:

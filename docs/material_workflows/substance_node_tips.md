@@ -39,6 +39,19 @@ Good uses:
 - Bark, stripped logs, bamboo, shelves, hay, and other fibrous materials.
 - Ice fracture/noise direction variation.
 
+## Turning Preview Grain Into Roughness Variation
+
+When a directional-noise split is temporarily connected to `ambient occlusion`
+for visibility, move it to a real material output before continuing:
+1. Keep the split as a grayscale material-variation mask, not as direct AO.
+2. For dry wood, send the split through `Levels` and remap it to a
+   medium-high roughness range, for example about `0.65-0.82`.
+3. Drive `specular roughness` from that remapped output.
+4. Generate AO from the tuned height with `HBAO` or an equivalent AO node.
+
+This keeps AO tied to actual surface relief while allowing grain to affect
+material response more strongly than base color.
+
 ## Pixel Region Discipline
 
 At 1024x1024, each original 16x16 pixel becomes a 64x64 working region. Use procedural detail inside those regions, but avoid erasing the original 16x16 structure unless the block needs a smoother material read.
@@ -59,3 +72,23 @@ For a usable Substance height guide:
 4. Use the extracted alpha height as the Minecraft parity height reference, then add procedural material height and generate a fresh final normal from the combined height.
 
 Use `--green-invert true` only when diagnosing or converting an OpenGL/Y+ input. For this pack, `--green-invert auto` resolves to no flip because LabPBR specifies DirectX/Y- normals.
+
+## Editable Graph vs Render Artifact
+
+Use `.sbs` files as the editable Substance Designer source. Use `.sbsar`
+files only as cooked render/runtime artifacts.
+
+For this workspace, regenerate preview maps with:
+
+```powershell
+.\tools\render_substance_workset.ps1 <texture_name>
+```
+
+The script:
+- reads `work/texture_workset/<texture>/substance/<texture>.sbs`
+- cooks a temporary `.sbsar` into `preview/sat/cooked/`
+- renders graph outputs into `preview/sat/render/`
+- writes `preview/sat/EDIT_THIS_GRAPH.md` with the exact `.sbs` path to edit
+
+Do not manually edit the `.sbsar`; reopen the `.sbs`, change the graph, then
+rerun the script.
