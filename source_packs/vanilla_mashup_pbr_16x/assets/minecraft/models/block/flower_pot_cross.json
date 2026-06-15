@@ -1,0 +1,54 @@
+{
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"1": "block/flower_pot",
+		"particle": "block/flower_pot",
+		"dirt": "block/dirt"
+	},
+	"elements": [
+		{
+			"from": [2.6, 4, 8],
+			"to": [13.4, 16, 8],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8], "rescale": true},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#plant"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#plant"}
+			}
+		},
+		{
+			"from": [8, 4, 2.6],
+			"to": [8, 16, 13.4],
+			"shade": false,
+			"rotation": {"angle": 45, "axis": "y", "origin": [8, 8, 8], "rescale": true},
+			"faces": {
+				"east": {"uv": [0, 0, 16, 16], "texture": "#plant"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#plant"}
+			}
+		},
+		{
+			"from": [5, 0, 5],
+			"to": [11, 6, 11],
+			"faces": {
+				"north": {"uv": [5, 10, 11, 16], "texture": "#1"},
+				"east": {"uv": [5, 10, 11, 16], "texture": "#1"},
+				"south": {"uv": [5, 10, 11, 16], "texture": "#1"},
+				"west": {"uv": [5, 10, 11, 16], "texture": "#1"},
+				"up": {"uv": [5, 4, 11, 10], "texture": "#1"},
+				"down": {"uv": [10, 15, 11, 16], "texture": "#1"}
+			}
+		},
+		{
+			"from": [10, 6, 10],
+			"to": [6, 4, 6],
+			"faces": {
+				"north": {"uv": [6, 4, 10, 5], "texture": "#1"},
+				"east": {"uv": [6, 4, 10, 5], "texture": "#1"},
+				"south": {"uv": [6, 4, 10, 5], "texture": "#1"},
+				"west": {"uv": [6, 4, 10, 5], "texture": "#1"},
+				"up": {"uv": [5, 5, 9, 9], "texture": "#dirt"}
+			}
+		}
+	]
+}

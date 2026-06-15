@@ -1,0 +1,326 @@
+task_name,slug,area_count,matched_material,copied_files
+Amethyst Cluster,amethyst_cluster,1,block/amethyst_cluster.png,block/amethyst_cluster.png;block/amethyst_cluster_n.png;block/amethyst_cluster_s.png
+Andesite,andesite,4,block/andesite.png,block/andesite.png;block/andesite_n.png;block/andesite_s.png
+Anvil,anvil,1,block/anvil.png,block/anvil.png;block/anvil_n.png;block/anvil_s.png
+Azalea,azalea,2,block/azalea_plant.png,block/azalea_plant.png;block/azalea_plant_s.png
+Azalea,azalea,2,block/azalea_side.png,block/azalea_side.png;block/azalea_side_s.png
+Azalea,azalea,2,block/azalea_top.png,block/azalea_top.png;block/azalea_top_s.png
+Azalea Leaves,azalea_leaves,2,block/azalea_leaves.png,block/azalea_leaves.png;block/azalea_leaves_n.png;block/azalea_leaves_s.png
+Bamboo Planks,bamboo_planks,1,block/bamboo_planks.png,block/bamboo_planks.png;block/bamboo_planks_n.png;block/bamboo_planks_s.png
+Barrel,barrel,3,block/barrel_bottom.png,block/barrel_bottom.png;block/barrel_bottom_n.png;block/barrel_bottom_s.png
+Barrel,barrel,3,block/barrel_side.png,block/barrel_side.png;block/barrel_side_n.png;block/barrel_side_s.png
+Barrel,barrel,3,block/barrel_top.png,block/barrel_top.png;block/barrel_top_n.png;block/barrel_top_s.png
+Barrel,barrel,3,block/barrel_top_open.png,block/barrel_top_open.png;block/barrel_top_open_n.png;block/barrel_top_open_s.png
+Beehive,beehive,1,block/beehive_end.png,block/beehive_end.png;block/beehive_end_n.png;block/beehive_end_s.png
+Beehive,beehive,1,block/beehive_front.png,block/beehive_front.png;block/beehive_front_n.png;block/beehive_front_s.png
+Beehive,beehive,1,block/beehive_front_honey.png,block/beehive_front_honey.png;block/beehive_front_honey_n.png;block/beehive_front_honey_s.png
+Beehive,beehive,1,block/beehive_side.png,block/beehive_side.png;block/beehive_side_n.png;block/beehive_side_s.png
+Bell,bell,1,block/bell_bottom.png,block/bell_bottom.png;block/bell_bottom_n.png;block/bell_bottom_s.png
+Bell,bell,1,block/bell_side.png,block/bell_side.png;block/bell_side_n.png;block/bell_side_s.png
+Bell,bell,1,block/bell_top.png,block/bell_top.png;block/bell_top_n.png;block/bell_top_s.png
+Bell,bell,1,entity/bell/bell_body.png,entity/bell/bell_body.png;entity/bell/bell_body_n.png;entity/bell/bell_body_s.png
+Birch eaves,birch_eaves,1,block/birch_planks.png,block/birch_planks.png;block/birch_planks_n.png;block/birch_planks_s.png
+Birch eaves,birch_eaves,1,block/birch_trapdoor.png,block/birch_trapdoor.png;block/birch_trapdoor_n.png;block/birch_trapdoor_s.png
+Birch eaves,birch_eaves,1,item/birch_trapdoor.png,item/birch_trapdoor.png
+Birch Leaves,birch_leaves,1,block/birch_leaves.png,block/birch_leaves.png;block/birch_leaves_n.png;block/birch_leaves_s.png
+Birch Planks,birch_planks,2,block/birch_planks.png,block/birch_planks.png;block/birch_planks_n.png;block/birch_planks_s.png
+Birch Trapdoor,birch_trapdoor,1,block/birch_trapdoor.png,block/birch_trapdoor.png;block/birch_trapdoor_n.png;block/birch_trapdoor_s.png
+Birch Trapdoor,birch_trapdoor,1,item/birch_trapdoor.png,item/birch_trapdoor.png
+Birch Wood,birch_wood,1,block/birch_log.png,block/birch_log.png;block/birch_log_n.png;block/birch_log_s.png
+Birch Wood,birch_wood,1,block/birch_log_top.png,block/birch_log_top.png;block/birch_log_top_n.png;block/birch_log_top_s.png
+Black Glazed Terracotta,black_glazed_terracotta,1,block/black_glazed_terracotta.png,block/black_glazed_terracotta.png;block/black_glazed_terracotta_n.png;block/black_glazed_terracotta_s.png
+Blackstone,blackstone,3,block/blackstone.png,block/blackstone.png;block/blackstone_n.png;block/blackstone_s.png
+Block of Coal,block_of_coal,1,block/coal_block.png,block/coal_block.png;block/coal_block_n.png;block/coal_block_s.png
+Block of Raw Gold,block_of_raw_gold,1,block/raw_gold_block.png,block/raw_gold_block.png;block/raw_gold_block_n.png;block/raw_gold_block_s.png
+Blue Ice,blue_ice,2,block/blue_ice.png,block/blue_ice.png;block/blue_ice_n.png;block/blue_ice_s.png
+Blue Stained Glass,blue_stained_glass,1,block/blue_stained_glass.png,block/blue_stained_glass.png;block/blue_stained_glass_n.png;block/blue_stained_glass_s.png
+Bone BLock,bone_block,1,block/bone_block_side.png,block/bone_block_side.png;block/bone_block_side_n.png;block/bone_block_side_s.png
+Bone BLock,bone_block,1,block/bone_block_top.png,block/bone_block_top.png;block/bone_block_top_n.png;block/bone_block_top_s.png
+Bookshelf,bookshelf,1,block/bookshelf.png,block/bookshelf.png;block/bookshelf_n.png;block/bookshelf_s.png
+Brain Coral,brain_coral,1,block/brain_coral.png,block/brain_coral.png
+Brain Coral Block,brain_coral_block,2,block/brain_coral_block.png,block/brain_coral_block.png;block/brain_coral_block_n.png;block/brain_coral_block_s.png
+Brain Coral Fan,brain_coral_fan,1,block/brain_coral_fan.png,block/brain_coral_fan.png
+Brewing Stand,brewing_stand,2,block/brewing_stand.png,block/brewing_stand.png;block/brewing_stand_n.png;block/brewing_stand_s.png
+Brewing Stand,brewing_stand,2,block/brewing_stand_base.png,block/brewing_stand_base.png;block/brewing_stand_base_n.png;block/brewing_stand_base_s.png
+Brewing Stand,brewing_stand,2,item/brewing_stand.png,item/brewing_stand.png
+Brown Mushroom Block,brown_mushroom_block,1,block/brown_mushroom_block.png,block/brown_mushroom_block.png;block/brown_mushroom_block_n.png;block/brown_mushroom_block_s.png
+Brown Terracotta,brown_terracotta,1,block/brown_terracotta.png,block/brown_terracotta.png;block/brown_terracotta_n.png;block/brown_terracotta_s.png
+Bubble Coral,bubble_coral,1,block/bubble_coral.png,block/bubble_coral.png
+Bubble Coral Block,bubble_coral_block,2,block/bubble_coral_block.png,block/bubble_coral_block.png;block/bubble_coral_block_n.png;block/bubble_coral_block_s.png
+Bubble Coral Fan,bubble_coral_fan,1,block/bubble_coral_fan.png,block/bubble_coral_fan.png
+Calcite,calcite,1,block/calcite.png,block/calcite.png;block/calcite_n.png;block/calcite_s.png
+Campfire,campfire,2,item/campfire.png,item/campfire.png
+Candle,candle,2,block/candle.png,block/candle.png;block/candle_n.png;block/candle_s.png
+Candle,candle,2,block/candle_lit.png,block/candle_lit.png;block/candle_lit_n.png;block/candle_lit_s.png
+Candle,candle,2,item/candle.png,item/candle.png
+Cartography Table,cartography_table,1,block/cartography_table_side1.png,block/cartography_table_side1.png;block/cartography_table_side1_n.png;block/cartography_table_side1_s.png
+Cartography Table,cartography_table,1,block/cartography_table_side2.png,block/cartography_table_side2.png;block/cartography_table_side2_n.png;block/cartography_table_side2_s.png
+Cartography Table,cartography_table,1,block/cartography_table_side3.png,block/cartography_table_side3.png;block/cartography_table_side3_n.png;block/cartography_table_side3_s.png
+Cartography Table,cartography_table,1,block/cartography_table_top.png,block/cartography_table_top.png;block/cartography_table_top_n.png;block/cartography_table_top_s.png
+Cauldron,cauldron,1,block/cauldron_bottom.png,block/cauldron_bottom.png;block/cauldron_bottom_n.png;block/cauldron_bottom_s.png
+Cauldron,cauldron,1,block/cauldron_inner.png,block/cauldron_inner.png;block/cauldron_inner_n.png;block/cauldron_inner_s.png
+Cauldron,cauldron,1,block/cauldron_side.png,block/cauldron_side.png;block/cauldron_side_n.png;block/cauldron_side_s.png
+Cauldron,cauldron,1,block/cauldron_top.png,block/cauldron_top.png;block/cauldron_top_n.png;block/cauldron_top_s.png
+Cauldron,cauldron,1,item/cauldron.png,item/cauldron.png
+Chain,chain,3,block/chain.png,block/chain.png;block/chain_n.png;block/chain_s.png
+Chain,chain,3,item/chain.png,item/chain.png
+Cherry Leaves,cherry_leaves,2,block/cherry_leaves.png,block/cherry_leaves.png;block/cherry_leaves_n.png;block/cherry_leaves_s.png
+Cherry Log,cherry_log,1,block/cherry_log.png,block/cherry_log.png;block/cherry_log_n.png;block/cherry_log_s.png
+Cherry Wood,cherry_wood,1,block/cherry_log.png,block/cherry_log.png;block/cherry_log_n.png;block/cherry_log_s.png
+Cherry Wood,cherry_wood,1,block/cherry_log_top.png,block/cherry_log_top.png;block/cherry_log_top_n.png;block/cherry_log_top_s.png
+Chest,chest,2,entity/chest/normal.png,entity/chest/normal.png;entity/chest/normal_n.png;entity/chest/normal_s.png
+Chest,chest,2,entity/chest/normal_left.png,entity/chest/normal_left.png;entity/chest/normal_left_n.png;entity/chest/normal_left_s.png
+Chest,chest,2,entity/chest/normal_right.png,entity/chest/normal_right.png;entity/chest/normal_right_n.png;entity/chest/normal_right_s.png
+Chiseled Bookshelf,chiseled_bookshelf,1,block/chiseled_bookshelf_empty.png,block/chiseled_bookshelf_empty.png;block/chiseled_bookshelf_empty_n.png;block/chiseled_bookshelf_empty_s.png
+Chiseled Bookshelf,chiseled_bookshelf,1,block/chiseled_bookshelf_occupied.png,block/chiseled_bookshelf_occupied.png;block/chiseled_bookshelf_occupied_n.png;block/chiseled_bookshelf_occupied_s.png
+Chiseled Bookshelf,chiseled_bookshelf,1,block/chiseled_bookshelf_side.png,block/chiseled_bookshelf_side.png;block/chiseled_bookshelf_side_n.png;block/chiseled_bookshelf_side_s.png
+Chiseled Bookshelf,chiseled_bookshelf,1,block/chiseled_bookshelf_top.png,block/chiseled_bookshelf_top.png;block/chiseled_bookshelf_top_n.png;block/chiseled_bookshelf_top_s.png
+Chiseled Stone Brick,chiseled_stone_brick,1,block/chiseled_stone_bricks.png,block/chiseled_stone_bricks.png;block/chiseled_stone_bricks_n.png;block/chiseled_stone_bricks_s.png
+Chiseled Stone Bricks,chiseled_stone_bricks,2,block/chiseled_stone_bricks.png,block/chiseled_stone_bricks.png;block/chiseled_stone_bricks_n.png;block/chiseled_stone_bricks_s.png
+Chiseled Tuff Bricks,chiseled_tuff_bricks,1,block/chiseled_tuff_bricks.png,block/chiseled_tuff_bricks.png;block/chiseled_tuff_bricks_n.png;block/chiseled_tuff_bricks_s.png
+Clay,clay,1,block/clay.png,block/clay.png;block/clay_n.png;block/clay_s.png
+Coarse Dirt,coarse_dirt,1,block/coarse_dirt.png,block/coarse_dirt.png;block/coarse_dirt_n.png;block/coarse_dirt_s.png
+Cobblestone,cobblestone,4,block/cobblestone.png,block/cobblestone.png;block/cobblestone_n.png;block/cobblestone_s.png
+Conduit,conduit,1,block/conduit.png,block/conduit.png
+Cornflower,cornflower,1,block/cornflower.png,block/cornflower.png;block/cornflower_s.png
+Crafting Table,crafting_table,1,block/crafting_table_front.png,block/crafting_table_front.png;block/crafting_table_front_n.png;block/crafting_table_front_s.png
+Crafting Table,crafting_table,1,block/crafting_table_side.png,block/crafting_table_side.png;block/crafting_table_side_n.png;block/crafting_table_side_s.png
+Crafting Table,crafting_table,1,block/crafting_table_top.png,block/crafting_table_top.png;block/crafting_table_top_n.png;block/crafting_table_top_s.png
+Dandelion,dandelion,1,block/dandelion.png,block/dandelion.png;block/dandelion_s.png
+Dark Oak Planks,dark_oak_planks,4,block/dark_oak_planks.png,block/dark_oak_planks.png;block/dark_oak_planks_n.png;block/dark_oak_planks_s.png
+Dark Oak Trapdoor,dark_oak_trapdoor,2,block/dark_oak_trapdoor.png,block/dark_oak_trapdoor.png;block/dark_oak_trapdoor_n.png;block/dark_oak_trapdoor_s.png
+Dark Oak Trapdoor,dark_oak_trapdoor,2,item/dark_oak_trapdoor.png,item/dark_oak_trapdoor.png
+Dark Oak Wood,dark_oak_wood,1,block/dark_oak_log.png,block/dark_oak_log.png;block/dark_oak_log_n.png;block/dark_oak_log_s.png
+Dark Oak Wood,dark_oak_wood,1,block/dark_oak_log_top.png,block/dark_oak_log_top.png;block/dark_oak_log_top_n.png;block/dark_oak_log_top_s.png
+Decorative Pot,decorative_pot,2,entity/decorated_pot/decorated_pot_base.png,entity/decorated_pot/decorated_pot_base.png;entity/decorated_pot/decorated_pot_base_n.png;entity/decorated_pot/decorated_pot_base_s.png
+Decorative Pot,decorative_pot,2,entity/decorated_pot/decorated_pot_side.png,entity/decorated_pot/decorated_pot_side.png;entity/decorated_pot/decorated_pot_side_n.png;entity/decorated_pot/decorated_pot_side_s.png
+Deepslate,deepslate,3,block/deepslate.png,block/deepslate.png;block/deepslate_n.png;block/deepslate_s.png
+Deepslate Bricks,deepslate_bricks,4,block/deepslate_bricks.png,block/deepslate_bricks.png;block/deepslate_bricks_n.png;block/deepslate_bricks_s.png
+Deepslate Tiles,deepslate_tiles,1,block/deepslate_tiles.png,block/deepslate_tiles.png;block/deepslate_tiles_n.png;block/deepslate_tiles_s.png
+Diamond Block,diamond_block,1,block/diamond_block.png,block/diamond_block.png;block/diamond_block_n.png;block/diamond_block_s.png
+Diorite,diorite,3,block/diorite.png,block/diorite.png;block/diorite_n.png;block/diorite_s.png
+Double Chest,double_chest,1,entity/chest/normal_left.png,entity/chest/normal_left.png;entity/chest/normal_left_n.png;entity/chest/normal_left_s.png
+Double Chest,double_chest,1,entity/chest/normal_right.png,entity/chest/normal_right.png;entity/chest/normal_right_n.png;entity/chest/normal_right_s.png
+Dragon Egg,dragon_egg,1,block/dragon_egg.png,block/dragon_egg.png;block/dragon_egg_n.png;block/dragon_egg_s.png
+Dripstone,dripstone,1,block/dripstone_block.png,block/dripstone_block.png;block/dripstone_block_n.png;block/dripstone_block_s.png
+Emerald Block,emerald_block,1,block/emerald_block.png,block/emerald_block.png;block/emerald_block_n.png;block/emerald_block_s.png
+End Rod,end_rod,1,block/end_rod.png,block/end_rod.png;block/end_rod_n.png;block/end_rod_s.png
+Fern,fern,2,block/fern.png,block/fern.png;block/fern_s.png
+Fire Coral,fire_coral,1,block/fire_coral.png,block/fire_coral.png
+Fire Coral Block,fire_coral_block,2,block/fire_coral_block.png,block/fire_coral_block.png;block/fire_coral_block_n.png;block/fire_coral_block_s.png
+Fire Coral Fan,fire_coral_fan,1,block/fire_coral_fan.png,block/fire_coral_fan.png
+Flower Pot,flower_pot,2,block/flower_pot.png,block/flower_pot.png;block/flower_pot_n.png;block/flower_pot_s.png
+Flower Pot,flower_pot,2,item/flower_pot.png,item/flower_pot.png
+Flowering Azalea,flowering_azalea,1,block/flowering_azalea_leaves.png,block/flowering_azalea_leaves.png;block/flowering_azalea_leaves_n.png;block/flowering_azalea_leaves_s.png
+Flowering Azalea,flowering_azalea,1,block/flowering_azalea_side.png,block/flowering_azalea_side.png;block/flowering_azalea_side_s.png
+Flowering Azalea,flowering_azalea,1,block/flowering_azalea_top.png,block/flowering_azalea_top.png;block/flowering_azalea_top_s.png
+Flowering Azalea Leaves,flowering_azalea_leaves,1,block/flowering_azalea_leaves.png,block/flowering_azalea_leaves.png;block/flowering_azalea_leaves_n.png;block/flowering_azalea_leaves_s.png
+Gilded Blackstone,gilded_blackstone,2,block/gilded_blackstone.png,block/gilded_blackstone.png;block/gilded_blackstone_n.png;block/gilded_blackstone_s.png
+Glass,glass,1,block/glass.png,block/glass.png;block/glass_n.png;block/glass_s.png
+Glow Lichen,glow_lichen,1,block/glow_lichen.png,block/glow_lichen.png;block/glow_lichen_n.png;block/glow_lichen_s.png
+Glowstone,glowstone,2,block/glowstone.png,block/glowstone.png;block/glowstone_n.png;block/glowstone_s.png
+Gold Block,gold_block,2,block/gold_block.png,block/gold_block.png;block/gold_block_n.png;block/gold_block_s.png
+Grass,grass,1,block/grass.png,block/grass.png
+Grass,grass,1,block/grass_block_side.png,block/grass_block_side.png;block/grass_block_side_n.png;block/grass_block_side_s.png
+Grass,grass,1,block/grass_block_snow.png,block/grass_block_snow.png;block/grass_block_snow_n.png;block/grass_block_snow_s.png
+Grass,grass,1,block/grass_block_top.png,block/grass_block_top.png;block/grass_block_top_n.png;block/grass_block_top_s.png
+Grass,grass,1,block/short_grass.png,block/short_grass.png;block/short_grass_n.png;block/short_grass_s.png
+Gravel,gravel,2,block/gravel.png,block/gravel.png;block/gravel_n.png;block/gravel_s.png
+Gray Stained Glass,gray_stained_glass,1,block/gray_stained_glass.png,block/gray_stained_glass.png;block/gray_stained_glass_n.png;block/gray_stained_glass_s.png
+Green Concrete Powder,green_concrete_powder,1,block/green_concrete_powder.png,block/green_concrete_powder.png;block/green_concrete_powder_n.png;block/green_concrete_powder_s.png
+Hay Bale,hay_bale,1,block/hay_block_side.png,block/hay_block_side.png;block/hay_block_side_n.png;block/hay_block_side_s.png
+Hay Bale,hay_bale,1,block/hay_block_top.png,block/hay_block_top.png;block/hay_block_top_n.png;block/hay_block_top_s.png
+Heavy Weighted Pressure Plate,heavy_weighted_pressure_plate,1,block/iron_block.png,block/iron_block.png;block/iron_block_n.png;block/iron_block_s.png
+Hopper,hopper,1,item/hopper.png,item/hopper.png
+Horn Coral,horn_coral,1,block/horn_coral.png,block/horn_coral.png
+Horn Coral Block,horn_coral_block,2,block/horn_coral_block.png,block/horn_coral_block.png;block/horn_coral_block_n.png;block/horn_coral_block_s.png
+Horn Coral Fan,horn_coral_fan,1,block/horn_coral_fan.png,block/horn_coral_fan.png
+Ice,ice,1,block/ice.png,block/ice.png;block/ice_n.png;block/ice_s.png
+Iron Bars,iron_bars,2,block/iron_bars.png,block/iron_bars.png;block/iron_bars_n.png;block/iron_bars_s.png
+Iron Block,iron_block,1,block/iron_block.png,block/iron_block.png;block/iron_block_n.png;block/iron_block_s.png
+Iron Blocks,iron_blocks,1,block/iron_block.png,block/iron_block.png;block/iron_block_n.png;block/iron_block_s.png
+Jungle Leaves,jungle_leaves,1,block/jungle_leaves.png,block/jungle_leaves.png;block/jungle_leaves_n.png;block/jungle_leaves_s.png
+Jungle Planks,jungle_planks,3,block/jungle_planks.png,block/jungle_planks.png;block/jungle_planks_n.png;block/jungle_planks_s.png
+Jungle Trapdoor,jungle_trapdoor,1,block/jungle_trapdoor.png,block/jungle_trapdoor.png;block/jungle_trapdoor_n.png;block/jungle_trapdoor_s.png
+Jungle Trapdoor,jungle_trapdoor,1,item/jungle_trapdoor.png,item/jungle_trapdoor.png
+Kelp,kelp,1,block/kelp.png,block/kelp.png
+Ladder,ladder,2,block/ladder.png,block/ladder.png;block/ladder_n.png
+Lantern,lantern,3,block/lantern.png,block/lantern.png;block/lantern_n.png;block/lantern_s.png
+Lantern,lantern,3,item/lantern.png,item/lantern.png
+Large Amethyst Bud,large_amethyst_bud,1,block/large_amethyst_bud.png,block/large_amethyst_bud.png;block/large_amethyst_bud_n.png;block/large_amethyst_bud_s.png
+Large Fern,large_fern,1,block/large_fern_bottom.png,block/large_fern_bottom.png;block/large_fern_bottom_s.png
+Large Fern,large_fern,1,block/large_fern_top.png,block/large_fern_top.png;block/large_fern_top_s.png
+Lava,lava,1,block/lava_flow.png,block/lava_flow.png;block/lava_flow_n.png;block/lava_flow_s.png
+Lava,lava,1,block/lava_still.png,block/lava_still.png;block/lava_still_n.png;block/lava_still_s.png
+Lava,lava,1,item/lava_bucket.png,item/lava_bucket.png
+Lava,lava,1,item/lava_bucket_base_animation.png,item/lava_bucket_base_animation.png
+Lever,lever,1,block/lever.png,block/lever.png;block/lever_n.png;block/lever_s.png
+Light Blue Stained Glass,light_blue_stained_glass,1,block/light_blue_stained_glass.png,block/light_blue_stained_glass.png;block/light_blue_stained_glass_n.png;block/light_blue_stained_glass_s.png
+Light Gray Stained Glass,light_gray_stained_glass,2,block/light_gray_stained_glass.png,block/light_gray_stained_glass.png;block/light_gray_stained_glass_n.png;block/light_gray_stained_glass_s.png
+Light Gray Terracotta,light_gray_terracotta,1,block/light_gray_terracotta.png,block/light_gray_terracotta.png;block/light_gray_terracotta_n.png;block/light_gray_terracotta_s.png
+Light Weighted Pressure Plate,light_weighted_pressure_plate,1,block/gold_block.png,block/gold_block.png;block/gold_block_n.png;block/gold_block_s.png
+Lightning Rod,lightning_rod,1,block/lightning_rod.png,block/lightning_rod.png;block/lightning_rod_n.png;block/lightning_rod_s.png
+Lilac,lilac,1,block/lilac_bottom.png,block/lilac_bottom.png;block/lilac_bottom_s.png
+Lilac,lilac,1,block/lilac_top.png,block/lilac_top.png;block/lilac_top_s.png
+Lilypad,lily_pad,1,block/lily_pad.png,block/lily_pad.png;block/lily_pad_n.png;block/lily_pad_s.png
+Lodestone,lodestone,1,block/lodestone_side.png,block/lodestone_side.png;block/lodestone_side_n.png;block/lodestone_side_s.png
+Lodestone,lodestone,1,block/lodestone_top.png,block/lodestone_top.png;block/lodestone_top_n.png;block/lodestone_top_s.png
+Magma Block,magma_block,1,block/magma.png,block/magma.png;block/magma_n.png;block/magma_s.png
+Mangrove Planks,mangrove_planks,2,block/mangrove_planks.png,block/mangrove_planks.png;block/mangrove_planks_n.png;block/mangrove_planks_s.png
+Mangrove Trapdoor,mangrove_trapdoor,2,block/mangrove_trapdoor.png,block/mangrove_trapdoor.png;block/mangrove_trapdoor_n.png;block/mangrove_trapdoor_s.png
+Mangrove Trapdoor,mangrove_trapdoor,2,item/mangrove_trapdoor.png,item/mangrove_trapdoor.png
+Mangrove Wood,mangrove_wood,1,block/mangrove_log.png,block/mangrove_log.png;block/mangrove_log_n.png;block/mangrove_log_s.png
+Mangrove Wood,mangrove_wood,1,block/mangrove_log_top.png,block/mangrove_log_top.png;block/mangrove_log_top_n.png;block/mangrove_log_top_s.png
+Medium Amethyst Bud,medium_amethyst_bud,1,block/medium_amethyst_bud.png,block/medium_amethyst_bud.png;block/medium_amethyst_bud_n.png;block/medium_amethyst_bud_s.png
+Moss Block,moss_block,1,block/moss_block.png,block/moss_block.png;block/moss_block_n.png;block/moss_block_s.png
+Moss Carpet,moss_carpet,1,block/pale_moss_carpet_side_small.png,block/pale_moss_carpet_side_small.png;block/pale_moss_carpet_side_small_n.png;block/pale_moss_carpet_side_small_s.png
+Moss Carpet,moss_carpet,1,block/pale_moss_carpet_side_tall.png,block/pale_moss_carpet_side_tall.png;block/pale_moss_carpet_side_tall_n.png;block/pale_moss_carpet_side_tall_s.png
+Mossy Cobblestone,mossy_cobblestone,2,block/mossy_cobblestone.png,block/mossy_cobblestone.png;block/mossy_cobblestone_n.png;block/mossy_cobblestone_s.png
+Mossy Stone Bricks,mossy_stone_bricks,2,block/mossy_stone_bricks.png,block/mossy_stone_bricks.png;block/mossy_stone_bricks_n.png;block/mossy_stone_bricks_s.png
+Mud Bricks,mud_bricks,1,block/mud_bricks.png,block/mud_bricks.png;block/mud_bricks_n.png;block/mud_bricks_s.png
+Mushroom Stem,mushroom_stem,1,block/mushroom_stem.png,block/mushroom_stem.png;block/mushroom_stem_n.png;block/mushroom_stem_s.png
+Nether Bricks,nether_bricks,1,block/nether_bricks.png,block/nether_bricks.png;block/nether_bricks_n.png;block/nether_bricks_s.png
+Netherite Block,netherite_block,1,block/netherite_block.png,block/netherite_block.png;block/netherite_block_n.png;block/netherite_block_s.png
+Noteblock,noteblock,1,block/note_block.png,block/note_block.png;block/note_block_n.png;block/note_block_s.png
+Oak Leaves,oak_leaves,2,block/oak_leaves.png,block/oak_leaves.png;block/oak_leaves_n.png;block/oak_leaves_s.png
+Oak Log,oak_log,2,block/oak_log.png,block/oak_log.png;block/oak_log_n.png;block/oak_log_s.png
+Oak Planks,oak_planks,3,block/oak_planks.png,block/oak_planks.png;block/oak_planks_n.png;block/oak_planks_s.png
+Oak Sapling,oak_sapling,1,block/oak_sapling.png,block/oak_sapling.png;block/oak_sapling_s.png
+Oak Trapdoor,oak_trapdoor,2,block/oak_trapdoor.png,block/oak_trapdoor.png;block/oak_trapdoor_n.png;block/oak_trapdoor_s.png
+Oak Trapdoor,oak_trapdoor,2,item/oak_trapdoor.png,item/oak_trapdoor.png
+Oak Wood,oak_wood,2,block/oak_log.png,block/oak_log.png;block/oak_log_n.png;block/oak_log_s.png
+Oak Wood,oak_wood,2,block/oak_log_top.png,block/oak_log_top.png;block/oak_log_top_n.png;block/oak_log_top_s.png
+Ochre Froglight,ochre_froglight,3,block/ochre_froglight_side.png,block/ochre_froglight_side.png;block/ochre_froglight_side_n.png;block/ochre_froglight_side_s.png
+Ochre Froglight,ochre_froglight,3,block/ochre_froglight_top.png,block/ochre_froglight_top.png;block/ochre_froglight_top_n.png;block/ochre_froglight_top_s.png
+Orange Stained Glass,orange_stained_glass,2,block/orange_stained_glass.png,block/orange_stained_glass.png;block/orange_stained_glass_n.png;block/orange_stained_glass_s.png
+Oxidised Copper,oxidized_copper,1,block/oxidized_copper.png,block/oxidized_copper.png;block/oxidized_copper_n.png;block/oxidized_copper_s.png
+Packed Ice,packed_ice,2,block/packed_ice.png,block/packed_ice.png;block/packed_ice_n.png;block/packed_ice_s.png
+Pale Moss Block,pale_moss_block,1,block/pale_moss.png,block/pale_moss.png;block/pale_moss_n.png;block/pale_moss_s.png
+Pale Oak Planks,pale_oak_planks,2,block/pale_oak_planks.png,block/pale_oak_planks.png;block/pale_oak_planks_n.png;block/pale_oak_planks_s.png
+Pale Oak Trapdoor,pale_oak_trapdoor,2,block/pale_oak_trapdoor.png,block/pale_oak_trapdoor.png;block/pale_oak_trapdoor_n.png;block/pale_oak_trapdoor_s.png
+Pale Oak Wood,pale_oak_wood,1,block/pale_oak_log.png,block/pale_oak_log.png;block/pale_oak_log_n.png;block/pale_oak_log_s.png
+Pale Oak Wood,pale_oak_wood,1,block/pale_oak_log_top.png,block/pale_oak_log_top.png;block/pale_oak_log_top_n.png;block/pale_oak_log_top_s.png
+Pink Petals 1,pink_petals_1,1,block/pink_petals.png,block/pink_petals.png;block/pink_petals_n.png;block/pink_petals_s.png
+Pink Petals 2,pink_petals_2,1,block/pink_petals.png,block/pink_petals.png;block/pink_petals_n.png;block/pink_petals_s.png
+Pink Petals 3,pink_petals_3,1,block/pink_petals.png,block/pink_petals.png;block/pink_petals_n.png;block/pink_petals_s.png
+Pink Petals 4,pink_petals_4,1,block/pink_petals.png,block/pink_petals.png;block/pink_petals_n.png;block/pink_petals_s.png
+Pink Stained Glass,pink_stained_glass,2,block/pink_stained_glass.png,block/pink_stained_glass.png;block/pink_stained_glass_n.png;block/pink_stained_glass_s.png
+Pink Terracotta,pink_terracotta,1,block/pink_terracotta.png,block/pink_terracotta.png;block/pink_terracotta_n.png;block/pink_terracotta_s.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_down_base.png,block/pointed_dripstone_down_base.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_down_frustum.png,block/pointed_dripstone_down_frustum.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_down_middle.png,block/pointed_dripstone_down_middle.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_down_tip.png,block/pointed_dripstone_down_tip.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_down_tip_merge.png,block/pointed_dripstone_down_tip_merge.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_up_base.png,block/pointed_dripstone_up_base.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_up_frustum.png,block/pointed_dripstone_up_frustum.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_up_middle.png,block/pointed_dripstone_up_middle.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_up_tip.png,block/pointed_dripstone_up_tip.png
+Pointed Dripstone,pointed_dripstone,1,block/pointed_dripstone_up_tip_merge.png,block/pointed_dripstone_up_tip_merge.png
+Polished Andesite,polished_andesite,3,block/polished_andesite.png,block/polished_andesite.png;block/polished_andesite_n.png;block/polished_andesite_s.png
+Polished Blackstone,polished_blackstone,2,block/polished_blackstone.png,block/polished_blackstone.png;block/polished_blackstone_n.png;block/polished_blackstone_s.png
+Polished Deepslate,polished_deepslate,2,block/polished_deepslate.png,block/polished_deepslate.png;block/polished_deepslate_n.png;block/polished_deepslate_s.png
+Polished Diorite,polished_diorite,3,block/polished_diorite.png,block/polished_diorite.png;block/polished_diorite_n.png;block/polished_diorite_s.png
+Polished Tuff,polished_tuff,2,block/polished_tuff.png,block/polished_tuff.png;block/polished_tuff_n.png;block/polished_tuff_s.png
+Poppy,poppy,1,block/poppy.png,block/poppy.png;block/poppy_s.png
+Purple Glazed Terracotta,purple_glazed_terracotta,1,block/purple_glazed_terracotta.png,block/purple_glazed_terracotta.png;block/purple_glazed_terracotta_n.png;block/purple_glazed_terracotta_s.png
+Purple Stained Glass,purple_stained_glass,1,block/purple_stained_glass.png,block/purple_stained_glass.png;block/purple_stained_glass_n.png;block/purple_stained_glass_s.png
+Quartz Bricks,quartz_bricks,1,block/quartz_bricks.png,block/quartz_bricks.png;block/quartz_bricks_n.png;block/quartz_bricks_s.png
+Rail,rail,1,block/rail.png,block/rail.png;block/rail_n.png;block/rail_s.png
+Red Mushroom Block,red_mushroom_block,1,block/red_mushroom_block.png,block/red_mushroom_block.png;block/red_mushroom_block_n.png;block/red_mushroom_block_s.png
+Red Stained Glass,red_stained_glass,1,block/red_stained_glass.png,block/red_stained_glass.png;block/red_stained_glass_n.png;block/red_stained_glass_s.png
+Red Terracotta,red_terracotta,1,block/red_terracotta.png,block/red_terracotta.png;block/red_terracotta_n.png;block/red_terracotta_s.png
+Red Wool,red_wool,1,block/red_wool.png,block/red_wool.png;block/red_wool_n.png;block/red_wool_s.png
+Redstone,redstone,1,block/redstone_block.png,block/redstone_block.png;block/redstone_block_n.png;block/redstone_block_s.png
+Redstone,redstone,1,block/redstone_dust_dot.png,block/redstone_dust_dot.png
+Redstone,redstone,1,item/redstone.png,item/redstone.png
+Redstone Torch,redstone_torch,1,block/redstone_torch.png,block/redstone_torch.png;block/redstone_torch_n.png;block/redstone_torch_s.png
+Sand,sand,2,block/sand.png,block/sand.png;block/sand_n.png;block/sand_s.png
+Sandstone,sandstone,2,block/sandstone.png,block/sandstone.png;block/sandstone_n.png;block/sandstone_s.png
+Scaffolding,scaffolding,1,block/scaffolding_bottom.png,block/scaffolding_bottom.png;block/scaffolding_bottom_n.png;block/scaffolding_bottom_s.png
+Scaffolding,scaffolding,1,block/scaffolding_side.png,block/scaffolding_side.png;block/scaffolding_side_n.png;block/scaffolding_side_s.png
+Scaffolding,scaffolding,1,block/scaffolding_top.png,block/scaffolding_top.png;block/scaffolding_top_n.png;block/scaffolding_top_s.png
+Sea Pickle,sea_pickle,2,block/sea_pickle.png,block/sea_pickle.png
+Seagrass,seagrass,1,block/seagrass.png,block/seagrass.png
+Short Grass,short_grass,2,block/short_grass.png,block/short_grass.png;block/short_grass_n.png;block/short_grass_s.png
+Shroomlight,shroomlight,1,block/shroomlight.png,block/shroomlight.png;block/shroomlight_n.png;block/shroomlight_s.png
+Skeleton Skull,skeleton_skull,2,entity/skeleton/skeleton.png,entity/skeleton/skeleton.png;entity/skeleton/skeleton_n.png;entity/skeleton/skeleton_s.png
+Smooth Quartz Block,smooth_quartz_block,1,block/quartz_block_bottom.png,block/quartz_block_bottom.png;block/quartz_block_bottom_n.png;block/quartz_block_bottom_s.png
+Smooth Quartz Block,smooth_quartz_block,1,block/quartz_block_side.png,block/quartz_block_side.png;block/quartz_block_side_n.png;block/quartz_block_side_s.png
+Smooth Quartz Block,smooth_quartz_block,1,block/quartz_block_top.png,block/quartz_block_top.png;block/quartz_block_top_n.png;block/quartz_block_top_s.png
+Smooth Stone,smooth_stone,1,block/smooth_stone.png,block/smooth_stone.png;block/smooth_stone_n.png;block/smooth_stone_s.png
+Smooth Stone Slab,smooth_stone_slab,1,block/smooth_stone.png,block/smooth_stone.png;block/smooth_stone_n.png;block/smooth_stone_s.png
+Smooth Stone Slab,smooth_stone_slab,1,block/smooth_stone_slab_side.png,block/smooth_stone_slab_side.png;block/smooth_stone_slab_side_n.png;block/smooth_stone_slab_side_s.png
+Snow Block,snow_block,1,block/snow.png,block/snow.png;block/snow_n.png;block/snow_s.png
+Snow Block,snow_block,1,entity/villager/type/snow.png,entity/villager/type/snow.png
+Snow Block,snow_block,1,entity/zombie_villager/type/snow.png,entity/zombie_villager/type/snow.png
+Soul Torch,soul_torch,1,block/soul_torch.png,block/soul_torch.png;block/soul_torch_n.png;block/soul_torch_s.png
+Soul Torch,soul_torch,1,block/torch/soul_torch.png,block/torch/soul_torch.png
+Spruce Door,spruce_door,2,item/spruce_door.png,item/spruce_door.png
+Spruce Leaves,spruce_leaves,1,block/spruce_leaves.png,block/spruce_leaves.png;block/spruce_leaves_n.png;block/spruce_leaves_s.png
+Spruce Log,spruce_log,1,block/spruce_log.png,block/spruce_log.png;block/spruce_log_n.png;block/spruce_log_s.png
+Spruce Planks,spruce_planks,7,block/spruce_planks.png,block/spruce_planks.png;block/spruce_planks_n.png;block/spruce_planks_s.png
+Spruce Trapdoor,spruce_trapdoor,1,block/spruce_trapdoor.png,block/spruce_trapdoor.png;block/spruce_trapdoor_n.png;block/spruce_trapdoor_s.png
+Spruce Trapdoor,spruce_trapdoor,1,item/spruce_trapdoor.png,item/spruce_trapdoor.png
+Spruce Wood,spruce_wood,2,block/spruce_log.png,block/spruce_log.png;block/spruce_log_n.png;block/spruce_log_s.png
+Spruce Wood,spruce_wood,2,block/spruce_log_top.png,block/spruce_log_top.png;block/spruce_log_top_n.png;block/spruce_log_top_s.png
+Sticky Piston,sticky_piston,1,block/piston_bottom.png,block/piston_bottom.png;block/piston_bottom_n.png;block/piston_bottom_s.png
+Sticky Piston,sticky_piston,1,block/piston_side.png,block/piston_side.png;block/piston_side_n.png;block/piston_side_s.png
+Sticky Piston,sticky_piston,1,block/piston_top_sticky.png,block/piston_top_sticky.png;block/piston_top_sticky_n.png;block/piston_top_sticky_s.png
+Stone,stone,3,block/stone.png,block/stone.png;block/stone_n.png;block/stone_s.png
+Stone,stone,3,entity/villager/profession_level/stone.png,entity/villager/profession_level/stone.png;entity/villager/profession_level/stone_n.png;entity/villager/profession_level/stone_s.png
+Stone,stone,3,entity/zombie_villager/profession_level/stone.png,entity/zombie_villager/profession_level/stone.png;entity/zombie_villager/profession_level/stone_n.png;entity/zombie_villager/profession_level/stone_s.png
+Stone Brick,stone_brick,1,block/stone_bricks.png,block/stone_bricks.png;block/stone_bricks_n.png;block/stone_bricks_s.png
+Stone Bricks,stone_bricks,3,block/stone_bricks.png,block/stone_bricks.png;block/stone_bricks_n.png;block/stone_bricks_s.png
+Stripped Birch Wood,stripped_birch_wood,1,block/stripped_birch_log.png,block/stripped_birch_log.png;block/stripped_birch_log_n.png;block/stripped_birch_log_s.png
+Stripped Birch Wood,stripped_birch_wood,1,block/stripped_birch_log_top.png,block/stripped_birch_log_top.png;block/stripped_birch_log_top_n.png;block/stripped_birch_log_top_s.png
+Stripped Dark Oak Wood,stripped_dark_oak_wood,2,block/stripped_dark_oak_log.png,block/stripped_dark_oak_log.png;block/stripped_dark_oak_log_n.png;block/stripped_dark_oak_log_s.png
+Stripped Dark Oak Wood,stripped_dark_oak_wood,2,block/stripped_dark_oak_log_top.png,block/stripped_dark_oak_log_top.png;block/stripped_dark_oak_log_top_n.png;block/stripped_dark_oak_log_top_s.png
+Stripped Oak Wood,stripped_oak_wood,2,block/stripped_oak_log.png,block/stripped_oak_log.png;block/stripped_oak_log_n.png;block/stripped_oak_log_s.png
+Stripped Oak Wood,stripped_oak_wood,2,block/stripped_oak_log_top.png,block/stripped_oak_log_top.png;block/stripped_oak_log_top_n.png;block/stripped_oak_log_top_s.png
+Stripped Pale Oak Wood,stripped_pale_oak_wood,1,block/stripped_pale_oak_log.png,block/stripped_pale_oak_log.png;block/stripped_pale_oak_log_n.png;block/stripped_pale_oak_log_s.png
+Stripped Pale Oak Wood,stripped_pale_oak_wood,1,block/stripped_pale_oak_log_top.png,block/stripped_pale_oak_log_top.png;block/stripped_pale_oak_log_top_n.png;block/stripped_pale_oak_log_top_s.png
+Stripped Spruce Log,stripped_spruce_log,1,block/stripped_spruce_log.png,block/stripped_spruce_log.png;block/stripped_spruce_log_n.png;block/stripped_spruce_log_s.png
+Stripped Spruce Wood,stripped_spruce_wood,3,block/stripped_spruce_log.png,block/stripped_spruce_log.png;block/stripped_spruce_log_n.png;block/stripped_spruce_log_s.png
+Stripped Spruce Wood,stripped_spruce_wood,3,block/stripped_spruce_log_top.png,block/stripped_spruce_log_top.png;block/stripped_spruce_log_top_n.png;block/stripped_spruce_log_top_s.png
+Stripped Warped Hyphae,stripped_warped_hyphae,1,block/stripped_warped_stem.png,block/stripped_warped_stem.png;block/stripped_warped_stem_n.png;block/stripped_warped_stem_s.png
+Stripped Warped Hyphae,stripped_warped_hyphae,1,block/stripped_warped_stem_top.png,block/stripped_warped_stem_top.png;block/stripped_warped_stem_top_n.png;block/stripped_warped_stem_top_s.png
+Sunflower,sunflower,1,block/sunflower_back.png,block/sunflower_back.png;block/sunflower_back_s.png
+Sunflower,sunflower,1,block/sunflower_bottom.png,block/sunflower_bottom.png;block/sunflower_bottom_s.png
+Sunflower,sunflower,1,block/sunflower_front.png,block/sunflower_front.png;block/sunflower_front_s.png
+Sunflower,sunflower,1,block/sunflower_top.png,block/sunflower_top.png;block/sunflower_top_s.png
+Tall Grass,tall_grass,2,block/grass/grass_grass_tall/tall_grass_atlas-a.png,block/grass/grass_grass_tall/tall_grass_atlas-a.png;block/grass/grass_grass_tall/tall_grass_atlas-a_n.png;block/grass/grass_grass_tall/tall_grass_atlas-a_s.png
+Tall Grass,tall_grass,2,block/grass/grass_grass_tall/tall_grass_atlas-b.png,block/grass/grass_grass_tall/tall_grass_atlas-b.png;block/grass/grass_grass_tall/tall_grass_atlas-b_s.png
+Tall Grass,tall_grass,2,block/grass/grass_grass_tall/tall_grass_atlas-b_n .png,block/grass/grass_grass_tall/tall_grass_atlas-b_n .png
+Tall Grass,tall_grass,2,block/grass/grass_grass_tall/tall_grass_atlas.png,block/grass/grass_grass_tall/tall_grass_atlas.png;block/grass/grass_grass_tall/tall_grass_atlas_n.png;block/grass/grass_grass_tall/tall_grass_atlas_s.png
+Tall Grass,tall_grass,2,block/tall_grass_atlas-a.png,block/tall_grass_atlas-a.png;block/tall_grass_atlas-a_n.png;block/tall_grass_atlas-a_s.png
+Tall Grass,tall_grass,2,block/tall_grass_atlas-b.png,block/tall_grass_atlas-b.png;block/tall_grass_atlas-b_s.png
+Tall Grass,tall_grass,2,block/tall_grass_atlas-b_n .png,block/tall_grass_atlas-b_n .png
+Tall Grass,tall_grass,2,block/tall_grass_atlas.png,block/tall_grass_atlas.png;block/tall_grass_atlas_n.png;block/tall_grass_atlas_s.png
+Tall Grass,tall_grass,2,block/tall_grass_bottom.png,block/tall_grass_bottom.png;block/tall_grass_bottom_n.png;block/tall_grass_bottom_s.png
+Tall Grass,tall_grass,2,block/tall_grass_top.png,block/tall_grass_top.png;block/tall_grass_top_n.png;block/tall_grass_top_s.png
+Torch,torch,3,block/torch.png,block/torch.png;block/torch_n.png;block/torch_s.png
+Torch,torch,3,block/torch/torch.png,block/torch/torch.png
+Tripwire Hook,tripwire_hook,1,block/tripwire_hook.png,block/tripwire_hook.png;block/tripwire_hook_n.png;block/tripwire_hook_s.png
+Tube Coral,tube_coral,1,block/tube_coral.png,block/tube_coral.png
+Tube Coral Block,tube_coral_block,2,block/tube_coral_block.png,block/tube_coral_block.png;block/tube_coral_block_n.png;block/tube_coral_block_s.png
+Tube Coral Fan,tube_coral_fan,1,block/tube_coral_fan.png,block/tube_coral_fan.png
+Tuff,tuff,3,block/tuff.png,block/tuff.png;block/tuff_n.png;block/tuff_s.png
+Verdant Froglight,verdant_froglight,1,block/verdant_froglight_side.png,block/verdant_froglight_side.png;block/verdant_froglight_side_n.png;block/verdant_froglight_side_s.png
+Verdant Froglight,verdant_froglight,1,block/verdant_froglight_top.png,block/verdant_froglight_top.png;block/verdant_froglight_top_n.png;block/verdant_froglight_top_s.png
+Vines,vines,2,block/vine.png,block/vine.png;block/vine_n.png;block/vine_s.png
+Warped Slab,warped_slab,1,block/warped_planks.png,block/warped_planks.png;block/warped_planks_n.png;block/warped_planks_s.png
+Water,water,2,block/water_flow.png,block/water_flow.png;block/water_flow_n.png
+Water,water,2,block/water_overlay.png,block/water_overlay.png
+Water,water,2,block/water_still.png,block/water_still.png;block/water_still_n.png
+Waxed Block of Copper,waxed_block_of_copper,1,block/copper_block.png,block/copper_block.png;block/copper_block_n.png;block/copper_block_s.png
+Waxed Exposed Copper Grate,waxed_exposed_copper_grate,1,block/exposed_copper_grate.png,block/exposed_copper_grate.png;block/exposed_copper_grate_n.png;block/exposed_copper_grate_s.png
+Waxed Exposed Copper Trapdoor,waxed_exposed_copper_trapdoor,1,block/exposed_copper_trapdoor.png,block/exposed_copper_trapdoor.png;block/exposed_copper_trapdoor_n.png;block/exposed_copper_trapdoor_s.png
+White Bed,white_bed,1,entity/bed/white.png,entity/bed/white.png;entity/bed/white_n.png;entity/bed/white_s.png
+White Concrete,white_concrete,1,block/white_concrete.png,block/white_concrete.png;block/white_concrete_n.png;block/white_concrete_s.png
+White Concrete Powder,white_concrete_powder,1,block/white_concrete_powder.png,block/white_concrete_powder.png;block/white_concrete_powder_n.png;block/white_concrete_powder_s.png
+White Stained Glass,white_stained_glass,1,block/white_stained_glass.png,block/white_stained_glass.png;block/white_stained_glass_n.png;block/white_stained_glass_s.png
+White Terracotta,white_terracotta,1,block/white_terracotta.png,block/white_terracotta.png;block/white_terracotta_n.png;block/white_terracotta_s.png
+White Wool,white_wool,1,block/white_wool.png,block/white_wool.png;block/white_wool_n.png;block/white_wool_s.png
+Wither Skeleton Skull,wither_skeleton_skull,1,entity/skeleton/wither_skeleton.png,entity/skeleton/wither_skeleton.png;entity/skeleton/wither_skeleton_n.png;entity/skeleton/wither_skeleton_s.png
+Yellow Stained Glass,yellow_stained_glass,1,block/yellow_stained_glass.png,block/yellow_stained_glass.png;block/yellow_stained_glass_n.png;block/yellow_stained_glass_s.png
+Yellow Terrracotta,yellow_terracotta,1,block/yellow_terracotta.png,block/yellow_terracotta.png;block/yellow_terracotta_n.png;block/yellow_terracotta_s.png

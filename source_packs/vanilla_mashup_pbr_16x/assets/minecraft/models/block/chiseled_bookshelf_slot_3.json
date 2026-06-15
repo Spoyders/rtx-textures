@@ -1,0 +1,17 @@
+{
+	"credit": "Made By Shulker",
+	"parent": "minecraft:block/chiseled_bookshelf",
+	"textures": {
+		"books": "block/chiseled_bookshelf_occupied"
+	},
+	"elements": [
+		{
+			"from": [11, 1, 0.25],
+			"to": [15, 7, 2.25],
+			"faces": {
+				"north": {"uv": [1, 9, 5, 15], "texture": "#books"},
+				"west": {"uv": [4, 9, 5, 15], "texture": "#books"}
+			}
+		}
+	]
+}

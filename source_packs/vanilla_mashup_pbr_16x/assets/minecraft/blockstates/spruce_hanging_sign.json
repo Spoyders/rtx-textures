@@ -1,0 +1,297 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "minecraft:block/spruce_hanging_sign"
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_ns"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 0
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_s_ws_n_en"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 1
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_ws_en"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 2
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_w_ws_e_en"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 3
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_we"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 4
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_w_wn_e_es"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 5
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_wn_es"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 6
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_n_wn_s_es"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 7
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_ns"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 8
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_s_ws_n_en"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 9
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_ws_en"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 10
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_w_ws_e_en"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 11
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_we"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 12
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_w_wn_e_es"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 13
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_wn_es"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 14
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_n_wn_s_es"
+      },
+      "when": {
+        "attached": false,
+        "rotation": 15
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_ns"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 0
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_s_ws_n_en"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 1
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_ws_en"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 2
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_w_ws_e_en"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 3
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_we"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 4
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_w_wn_e_es"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 5
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_wn_es"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 6
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_n_wn_s_es"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 7
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_ns"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 8
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_s_ws_n_en"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 9
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_ws_en"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 10
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_w_ws_e_en"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 11
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_we"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 12
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_w_wn_e_es"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 13
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_wn_es"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 14
+      }
+    },
+    {
+      "apply": {
+        "model": "minecraft:block/template_hanging_sign_attached_n_wn_s_es"
+      },
+      "when": {
+        "attached": true,
+        "rotation": 15
+      }
+    }
+  ]
+}

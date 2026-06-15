@@ -1,0 +1,15 @@
+Base: SPBR
+Overlays: Stay True
+Grass: Reimagined
+Crops: Fancy Crops
+Carpet: Reimagined
+Item Frame: Reimagined
+Sounds: Reimagined
+Chests: Reimagined
+Ender Chest: Fresh Textures
+Items: Detail Brush, Fresh Textures, Reimagined
+Discs: MistaThings
+Misc Stuff: Vanilla Tweaks
+More PBR Textures: Fire Rekindled
+Font: Fresh Textures
+Pack Icon: SkulkingShadow

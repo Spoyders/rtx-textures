@@ -1,0 +1,2280 @@
+{
+  "matched": [
+    {
+      "task_name": "Amethyst Cluster",
+      "slug": "amethyst_cluster",
+      "area_count": "1",
+      "matched_material": "block/amethyst_cluster.png",
+      "copied_files": "block/amethyst_cluster.png;block/amethyst_cluster_n.png;block/amethyst_cluster_s.png"
+    },
+    {
+      "task_name": "Andesite",
+      "slug": "andesite",
+      "area_count": "4",
+      "matched_material": "block/andesite.png",
+      "copied_files": "block/andesite.png;block/andesite_n.png;block/andesite_s.png"
+    },
+    {
+      "task_name": "Anvil",
+      "slug": "anvil",
+      "area_count": "1",
+      "matched_material": "block/anvil.png",
+      "copied_files": "block/anvil.png;block/anvil_n.png;block/anvil_s.png"
+    },
+    {
+      "task_name": "Azalea",
+      "slug": "azalea",
+      "area_count": "2",
+      "matched_material": "block/azalea_plant.png",
+      "copied_files": "block/azalea_plant.png;block/azalea_plant_s.png"
+    },
+    {
+      "task_name": "Azalea",
+      "slug": "azalea",
+      "area_count": "2",
+      "matched_material": "block/azalea_side.png",
+      "copied_files": "block/azalea_side.png;block/azalea_side_s.png"
+    },
+    {
+      "task_name": "Azalea",
+      "slug": "azalea",
+      "area_count": "2",
+      "matched_material": "block/azalea_top.png",
+      "copied_files": "block/azalea_top.png;block/azalea_top_s.png"
+    },
+    {
+      "task_name": "Azalea Leaves",
+      "slug": "azalea_leaves",
+      "area_count": "2",
+      "matched_material": "block/azalea_leaves.png",
+      "copied_files": "block/azalea_leaves.png;block/azalea_leaves_n.png;block/azalea_leaves_s.png"
+    },
+    {
+      "task_name": "Bamboo Planks",
+      "slug": "bamboo_planks",
+      "area_count": "1",
+      "matched_material": "block/bamboo_planks.png",
+      "copied_files": "block/bamboo_planks.png;block/bamboo_planks_n.png;block/bamboo_planks_s.png"
+    },
+    {
+      "task_name": "Barrel",
+      "slug": "barrel",
+      "area_count": "3",
+      "matched_material": "block/barrel_bottom.png",
+      "copied_files": "block/barrel_bottom.png;block/barrel_bottom_n.png;block/barrel_bottom_s.png"
+    },
+    {
+      "task_name": "Barrel",
+      "slug": "barrel",
+      "area_count": "3",
+      "matched_material": "block/barrel_side.png",
+      "copied_files": "block/barrel_side.png;block/barrel_side_n.png;block/barrel_side_s.png"
+    },
+    {
+      "task_name": "Barrel",
+      "slug": "barrel",
+      "area_count": "3",
+      "matched_material": "block/barrel_top.png",
+      "copied_files": "block/barrel_top.png;block/barrel_top_n.png;block/barrel_top_s.png"
+    },
+    {
+      "task_name": "Barrel",
+      "slug": "barrel",
+      "area_count": "3",
+      "matched_material": "block/barrel_top_open.png",
+      "copied_files": "block/barrel_top_open.png;block/barrel_top_open_n.png;block/barrel_top_open_s.png"
+    },
+    {
+      "task_name": "Beehive",
+      "slug": "beehive",
+      "area_count": "1",
+      "matched_material": "block/beehive_end.png",
+      "copied_files": "block/beehive_end.png;block/beehive_end_n.png;block/beehive_end_s.png"
+    },
+    {
+      "task_name": "Beehive",
+      "slug": "beehive",
+      "area_count": "1",
+      "matched_material": "block/beehive_front.png",
+      "copied_files": "block/beehive_front.png;block/beehive_front_n.png;block/beehive_front_s.png"
+    },
+    {
+      "task_name": "Beehive",
+      "slug": "beehive",
+      "area_count": "1",
+      "matched_material": "block/beehive_front_honey.png",
+      "copied_files": "block/beehive_front_honey.png;block/beehive_front_honey_n.png;block/beehive_front_honey_s.png"
+    },
+    {
+      "task_name": "Beehive",
+      "slug": "beehive",
+      "area_count": "1",
+      "matched_material": "block/beehive_side.png",
+      "copied_files": "block/beehive_side.png;block/beehive_side_n.png;block/beehive_side_s.png"
+    },
+    {
+      "task_name": "Bell",
+      "slug": "bell",
+      "area_count": "1",
+      "matched_material": "block/bell_bottom.png",
+      "copied_files": "block/bell_bottom.png;block/bell_bottom_n.png;block/bell_bottom_s.png"
+    },
+    {
+      "task_name": "Bell",
+      "slug": "bell",
+      "area_count": "1",
+      "matched_material": "block/bell_side.png",
+      "copied_files": "block/bell_side.png;block/bell_side_n.png;block/bell_side_s.png"
+    },
+    {
+      "task_name": "Bell",
+      "slug": "bell",
+      "area_count": "1",
+      "matched_material": "block/bell_top.png",
+      "copied_files": "block/bell_top.png;block/bell_top_n.png;block/bell_top_s.png"
+    },
+    {
+      "task_name": "Bell",
+      "slug": "bell",
+      "area_count": "1",
+      "matched_material": "entity/bell/bell_body.png",
+      "copied_files": "entity/bell/bell_body.png;entity/bell/bell_body_n.png;entity/bell/bell_body_s.png"
+    },
+    {
+      "task_name": "Birch eaves",
+      "slug": "birch_eaves",
+      "area_count": "1",
+      "matched_material": "block/birch_planks.png",
+      "copied_files": "block/birch_planks.png;block/birch_planks_n.png;block/birch_planks_s.png"
+    },
+    {
+      "task_name": "Birch eaves",
+      "slug": "birch_eaves",
+      "area_count": "1",
+      "matched_material": "block/birch_trapdoor.png",
+      "copied_files": "block/birch_trapdoor.png;block/birch_trapdoor_n.png;block/birch_trapdoor_s.png"
+    },
+    {
+      "task_name": "Birch eaves",
+      "slug": "birch_eaves",
+      "area_count": "1",
+      "matched_material": "item/birch_trapdoor.png",
+      "copied_files": "item/birch_trapdoor.png"
+    },
+    {
+      "task_name": "Birch Leaves",
+      "slug": "birch_leaves",
+      "area_count": "1",
+      "matched_material": "block/birch_leaves.png",
+      "copied_files": "block/birch_leaves.png;block/birch_leaves_n.png;block/birch_leaves_s.png"
+    },
+    {
+      "task_name": "Birch Planks",
+      "slug": "birch_planks",
+      "area_count": "2",
+      "matched_material": "block/birch_planks.png",
+      "copied_files": "block/birch_planks.png;block/birch_planks_n.png;block/birch_planks_s.png"
+    },
+    {
+      "task_name": "Birch Trapdoor",
+      "slug": "birch_trapdoor",
+      "area_count": "1",
+      "matched_material": "block/birch_trapdoor.png",
+      "copied_files": "block/birch_trapdoor.png;block/birch_trapdoor_n.png;block/birch_trapdoor_s.png"
+    },
+    {
+      "task_name": "Birch Trapdoor",
+      "slug": "birch_trapdoor",
+      "area_count": "1",
+      "matched_material": "item/birch_trapdoor.png",
+      "copied_files": "item/birch_trapdoor.png"
+    },
+    {
+      "task_name": "Birch Wood",
+      "slug": "birch_wood",
+      "area_count": "1",
+      "matched_material": "block/birch_log.png",
+      "copied_files": "block/birch_log.png;block/birch_log_n.png;block/birch_log_s.png"
+    },
+    {
+      "task_name": "Birch Wood",
+      "slug": "birch_wood",
+      "area_count": "1",
+      "matched_material": "block/birch_log_top.png",
+      "copied_files": "block/birch_log_top.png;block/birch_log_top_n.png;block/birch_log_top_s.png"
+    },
+    {
+      "task_name": "Black Glazed Terracotta",
+      "slug": "black_glazed_terracotta",
+      "area_count": "1",
+      "matched_material": "block/black_glazed_terracotta.png",
+      "copied_files": "block/black_glazed_terracotta.png;block/black_glazed_terracotta_n.png;block/black_glazed_terracotta_s.png"
+    },
+    {
+      "task_name": "Blackstone",
+      "slug": "blackstone",
+      "area_count": "3",
+      "matched_material": "block/blackstone.png",
+      "copied_files": "block/blackstone.png;block/blackstone_n.png;block/blackstone_s.png"
+    },
+    {
+      "task_name": "Block of Coal",
+      "slug": "block_of_coal",
+      "area_count": "1",
+      "matched_material": "block/coal_block.png",
+      "copied_files": "block/coal_block.png;block/coal_block_n.png;block/coal_block_s.png"
+    },
+    {
+      "task_name": "Block of Raw Gold",
+      "slug": "block_of_raw_gold",
+      "area_count": "1",
+      "matched_material": "block/raw_gold_block.png",
+      "copied_files": "block/raw_gold_block.png;block/raw_gold_block_n.png;block/raw_gold_block_s.png"
+    },
+    {
+      "task_name": "Blue Ice",
+      "slug": "blue_ice",
+      "area_count": "2",
+      "matched_material": "block/blue_ice.png",
+      "copied_files": "block/blue_ice.png;block/blue_ice_n.png;block/blue_ice_s.png"
+    },
+    {
+      "task_name": "Blue Stained Glass",
+      "slug": "blue_stained_glass",
+      "area_count": "1",
+      "matched_material": "block/blue_stained_glass.png",
+      "copied_files": "block/blue_stained_glass.png;block/blue_stained_glass_n.png;block/blue_stained_glass_s.png"
+    },
+    {
+      "task_name": "Bone BLock",
+      "slug": "bone_block",
+      "area_count": "1",
+      "matched_material": "block/bone_block_side.png",
+      "copied_files": "block/bone_block_side.png;block/bone_block_side_n.png;block/bone_block_side_s.png"
+    },
+    {
+      "task_name": "Bone BLock",
+      "slug": "bone_block",
+      "area_count": "1",
+      "matched_material": "block/bone_block_top.png",
+      "copied_files": "block/bone_block_top.png;block/bone_block_top_n.png;block/bone_block_top_s.png"
+    },
+    {
+      "task_name": "Bookshelf",
+      "slug": "bookshelf",
+      "area_count": "1",
+      "matched_material": "block/bookshelf.png",
+      "copied_files": "block/bookshelf.png;block/bookshelf_n.png;block/bookshelf_s.png"
+    },
+    {
+      "task_name": "Brain Coral",
+      "slug": "brain_coral",
+      "area_count": "1",
+      "matched_material": "block/brain_coral.png",
+      "copied_files": "block/brain_coral.png"
+    },
+    {
+      "task_name": "Brain Coral Block",
+      "slug": "brain_coral_block",
+      "area_count": "2",
+      "matched_material": "block/brain_coral_block.png",
+      "copied_files": "block/brain_coral_block.png;block/brain_coral_block_n.png;block/brain_coral_block_s.png"
+    },
+    {
+      "task_name": "Brain Coral Fan",
+      "slug": "brain_coral_fan",
+      "area_count": "1",
+      "matched_material": "block/brain_coral_fan.png",
+      "copied_files": "block/brain_coral_fan.png"
+    },
+    {
+      "task_name": "Brewing Stand",
+      "slug": "brewing_stand",
+      "area_count": "2",
+      "matched_material": "block/brewing_stand.png",
+      "copied_files": "block/brewing_stand.png;block/brewing_stand_n.png;block/brewing_stand_s.png"
+    },
+    {
+      "task_name": "Brewing Stand",
+      "slug": "brewing_stand",
+      "area_count": "2",
+      "matched_material": "block/brewing_stand_base.png",
+      "copied_files": "block/brewing_stand_base.png;block/brewing_stand_base_n.png;block/brewing_stand_base_s.png"
+    },
+    {
+      "task_name": "Brewing Stand",
+      "slug": "brewing_stand",
+      "area_count": "2",
+      "matched_material": "item/brewing_stand.png",
+      "copied_files": "item/brewing_stand.png"
+    },
+    {
+      "task_name": "Brown Mushroom Block",
+      "slug": "brown_mushroom_block",
+      "area_count": "1",
+      "matched_material": "block/brown_mushroom_block.png",
+      "copied_files": "block/brown_mushroom_block.png;block/brown_mushroom_block_n.png;block/brown_mushroom_block_s.png"
+    },
+    {
+      "task_name": "Brown Terracotta",
+      "slug": "brown_terracotta",
+      "area_count": "1",
+      "matched_material": "block/brown_terracotta.png",
+      "copied_files": "block/brown_terracotta.png;block/brown_terracotta_n.png;block/brown_terracotta_s.png"
+    },
+    {
+      "task_name": "Bubble Coral",
+      "slug": "bubble_coral",
+      "area_count": "1",
+      "matched_material": "block/bubble_coral.png",
+      "copied_files": "block/bubble_coral.png"
+    },
+    {
+      "task_name": "Bubble Coral Block",
+      "slug": "bubble_coral_block",
+      "area_count": "2",
+      "matched_material": "block/bubble_coral_block.png",
+      "copied_files": "block/bubble_coral_block.png;block/bubble_coral_block_n.png;block/bubble_coral_block_s.png"
+    },
+    {
+      "task_name": "Bubble Coral Fan",
+      "slug": "bubble_coral_fan",
+      "area_count": "1",
+      "matched_material": "block/bubble_coral_fan.png",
+      "copied_files": "block/bubble_coral_fan.png"
+    },
+    {
+      "task_name": "Calcite",
+      "slug": "calcite",
+      "area_count": "1",
+      "matched_material": "block/calcite.png",
+      "copied_files": "block/calcite.png;block/calcite_n.png;block/calcite_s.png"
+    },
+    {
+      "task_name": "Campfire",
+      "slug": "campfire",
+      "area_count": "2",
+      "matched_material": "item/campfire.png",
+      "copied_files": "item/campfire.png"
+    },
+    {
+      "task_name": "Candle",
+      "slug": "candle",
+      "area_count": "2",
+      "matched_material": "block/candle.png",
+      "copied_files": "block/candle.png;block/candle_n.png;block/candle_s.png"
+    },
+    {
+      "task_name": "Candle",
+      "slug": "candle",
+      "area_count": "2",
+      "matched_material": "block/candle_lit.png",
+      "copied_files": "block/candle_lit.png;block/candle_lit_n.png;block/candle_lit_s.png"
+    },
+    {
+      "task_name": "Candle",
+      "slug": "candle",
+      "area_count": "2",
+      "matched_material": "item/candle.png",
+      "copied_files": "item/candle.png"
+    },
+    {
+      "task_name": "Cartography Table",
+      "slug": "cartography_table",
+      "area_count": "1",
+      "matched_material": "block/cartography_table_side1.png",
+      "copied_files": "block/cartography_table_side1.png;block/cartography_table_side1_n.png;block/cartography_table_side1_s.png"
+    },
+    {
+      "task_name": "Cartography Table",
+      "slug": "cartography_table",
+      "area_count": "1",
+      "matched_material": "block/cartography_table_side2.png",
+      "copied_files": "block/cartography_table_side2.png;block/cartography_table_side2_n.png;block/cartography_table_side2_s.png"
+    },
+    {
+      "task_name": "Cartography Table",
+      "slug": "cartography_table",
+      "area_count": "1",
+      "matched_material": "block/cartography_table_side3.png",
+      "copied_files": "block/cartography_table_side3.png;block/cartography_table_side3_n.png;block/cartography_table_side3_s.png"
+    },
+    {
+      "task_name": "Cartography Table",
+      "slug": "cartography_table",
+      "area_count": "1",
+      "matched_material": "block/cartography_table_top.png",
+      "copied_files": "block/cartography_table_top.png;block/cartography_table_top_n.png;block/cartography_table_top_s.png"
+    },
+    {
+      "task_name": "Cauldron",
+      "slug": "cauldron",
+      "area_count": "1",
+      "matched_material": "block/cauldron_bottom.png",
+      "copied_files": "block/cauldron_bottom.png;block/cauldron_bottom_n.png;block/cauldron_bottom_s.png"
+    },
+    {
+      "task_name": "Cauldron",
+      "slug": "cauldron",
+      "area_count": "1",
+      "matched_material": "block/cauldron_inner.png",
+      "copied_files": "block/cauldron_inner.png;block/cauldron_inner_n.png;block/cauldron_inner_s.png"
+    },
+    {
+      "task_name": "Cauldron",
+      "slug": "cauldron",
+      "area_count": "1",
+      "matched_material": "block/cauldron_side.png",
+      "copied_files": "block/cauldron_side.png;block/cauldron_side_n.png;block/cauldron_side_s.png"
+    },
+    {
+      "task_name": "Cauldron",
+      "slug": "cauldron",
+      "area_count": "1",
+      "matched_material": "block/cauldron_top.png",
+      "copied_files": "block/cauldron_top.png;block/cauldron_top_n.png;block/cauldron_top_s.png"
+    },
+    {
+      "task_name": "Cauldron",
+      "slug": "cauldron",
+      "area_count": "1",
+      "matched_material": "item/cauldron.png",
+      "copied_files": "item/cauldron.png"
+    },
+    {
+      "task_name": "Chain",
+      "slug": "chain",
+      "area_count": "3",
+      "matched_material": "block/chain.png",
+      "copied_files": "block/chain.png;block/chain_n.png;block/chain_s.png"
+    },
+    {
+      "task_name": "Chain",
+      "slug": "chain",
+      "area_count": "3",
+      "matched_material": "item/chain.png",
+      "copied_files": "item/chain.png"
+    },
+    {
+      "task_name": "Cherry Leaves",
+      "slug": "cherry_leaves",
+      "area_count": "2",
+      "matched_material": "block/cherry_leaves.png",
+      "copied_files": "block/cherry_leaves.png;block/cherry_leaves_n.png;block/cherry_leaves_s.png"
+    },
+    {
+      "task_name": "Cherry Log",
+      "slug": "cherry_log",
+      "area_count": "1",
+      "matched_material": "block/cherry_log.png",
+      "copied_files": "block/cherry_log.png;block/cherry_log_n.png;block/cherry_log_s.png"
+    },
+    {
+      "task_name": "Cherry Wood",
+      "slug": "cherry_wood",
+      "area_count": "1",
+      "matched_material": "block/cherry_log.png",
+      "copied_files": "block/cherry_log.png;block/cherry_log_n.png;block/cherry_log_s.png"
+    },
+    {
+      "task_name": "Cherry Wood",
+      "slug": "cherry_wood",
+      "area_count": "1",
+      "matched_material": "block/cherry_log_top.png",
+      "copied_files": "block/cherry_log_top.png;block/cherry_log_top_n.png;block/cherry_log_top_s.png"
+    },
+    {
+      "task_name": "Chest",
+      "slug": "chest",
+      "area_count": "2",
+      "matched_material": "entity/chest/normal.png",
+      "copied_files": "entity/chest/normal.png;entity/chest/normal_n.png;entity/chest/normal_s.png"
+    },
+    {
+      "task_name": "Chest",
+      "slug": "chest",
+      "area_count": "2",
+      "matched_material": "entity/chest/normal_left.png",
+      "copied_files": "entity/chest/normal_left.png;entity/chest/normal_left_n.png;entity/chest/normal_left_s.png"
+    },
+    {
+      "task_name": "Chest",
+      "slug": "chest",
+      "area_count": "2",
+      "matched_material": "entity/chest/normal_right.png",
+      "copied_files": "entity/chest/normal_right.png;entity/chest/normal_right_n.png;entity/chest/normal_right_s.png"
+    },
+    {
+      "task_name": "Chiseled Bookshelf",
+      "slug": "chiseled_bookshelf",
+      "area_count": "1",
+      "matched_material": "block/chiseled_bookshelf_empty.png",
+      "copied_files": "block/chiseled_bookshelf_empty.png;block/chiseled_bookshelf_empty_n.png;block/chiseled_bookshelf_empty_s.png"
+    },
+    {
+      "task_name": "Chiseled Bookshelf",
+      "slug": "chiseled_bookshelf",
+      "area_count": "1",
+      "matched_material": "block/chiseled_bookshelf_occupied.png",
+      "copied_files": "block/chiseled_bookshelf_occupied.png;block/chiseled_bookshelf_occupied_n.png;block/chiseled_bookshelf_occupied_s.png"
+    },
+    {
+      "task_name": "Chiseled Bookshelf",
+      "slug": "chiseled_bookshelf",
+      "area_count": "1",
+      "matched_material": "block/chiseled_bookshelf_side.png",
+      "copied_files": "block/chiseled_bookshelf_side.png;block/chiseled_bookshelf_side_n.png;block/chiseled_bookshelf_side_s.png"
+    },
+    {
+      "task_name": "Chiseled Bookshelf",
+      "slug": "chiseled_bookshelf",
+      "area_count": "1",
+      "matched_material": "block/chiseled_bookshelf_top.png",
+      "copied_files": "block/chiseled_bookshelf_top.png;block/chiseled_bookshelf_top_n.png;block/chiseled_bookshelf_top_s.png"
+    },
+    {
+      "task_name": "Chiseled Stone Brick",
+      "slug": "chiseled_stone_brick",
+      "area_count": "1",
+      "matched_material": "block/chiseled_stone_bricks.png",
+      "copied_files": "block/chiseled_stone_bricks.png;block/chiseled_stone_bricks_n.png;block/chiseled_stone_bricks_s.png"
+    },
+    {
+      "task_name": "Chiseled Stone Bricks",
+      "slug": "chiseled_stone_bricks",
+      "area_count": "2",
+      "matched_material": "block/chiseled_stone_bricks.png",
+      "copied_files": "block/chiseled_stone_bricks.png;block/chiseled_stone_bricks_n.png;block/chiseled_stone_bricks_s.png"
+    },
+    {
+      "task_name": "Chiseled Tuff Bricks",
+      "slug": "chiseled_tuff_bricks",
+      "area_count": "1",
+      "matched_material": "block/chiseled_tuff_bricks.png",
+      "copied_files": "block/chiseled_tuff_bricks.png;block/chiseled_tuff_bricks_n.png;block/chiseled_tuff_bricks_s.png"
+    },
+    {
+      "task_name": "Clay",
+      "slug": "clay",
+      "area_count": "1",
+      "matched_material": "block/clay.png",
+      "copied_files": "block/clay.png;block/clay_n.png;block/clay_s.png"
+    },
+    {
+      "task_name": "Coarse Dirt",
+      "slug": "coarse_dirt",
+      "area_count": "1",
+      "matched_material": "block/coarse_dirt.png",
+      "copied_files": "block/coarse_dirt.png;block/coarse_dirt_n.png;block/coarse_dirt_s.png"
+    },
+    {
+      "task_name": "Cobblestone",
+      "slug": "cobblestone",
+      "area_count": "4",
+      "matched_material": "block/cobblestone.png",
+      "copied_files": "block/cobblestone.png;block/cobblestone_n.png;block/cobblestone_s.png"
+    },
+    {
+      "task_name": "Conduit",
+      "slug": "conduit",
+      "area_count": "1",
+      "matched_material": "block/conduit.png",
+      "copied_files": "block/conduit.png"
+    },
+    {
+      "task_name": "Cornflower",
+      "slug": "cornflower",
+      "area_count": "1",
+      "matched_material": "block/cornflower.png",
+      "copied_files": "block/cornflower.png;block/cornflower_s.png"
+    },
+    {
+      "task_name": "Crafting Table",
+      "slug": "crafting_table",
+      "area_count": "1",
+      "matched_material": "block/crafting_table_front.png",
+      "copied_files": "block/crafting_table_front.png;block/crafting_table_front_n.png;block/crafting_table_front_s.png"
+    },
+    {
+      "task_name": "Crafting Table",
+      "slug": "crafting_table",
+      "area_count": "1",
+      "matched_material": "block/crafting_table_side.png",
+      "copied_files": "block/crafting_table_side.png;block/crafting_table_side_n.png;block/crafting_table_side_s.png"
+    },
+    {
+      "task_name": "Crafting Table",
+      "slug": "crafting_table",
+      "area_count": "1",
+      "matched_material": "block/crafting_table_top.png",
+      "copied_files": "block/crafting_table_top.png;block/crafting_table_top_n.png;block/crafting_table_top_s.png"
+    },
+    {
+      "task_name": "Dandelion",
+      "slug": "dandelion",
+      "area_count": "1",
+      "matched_material": "block/dandelion.png",
+      "copied_files": "block/dandelion.png;block/dandelion_s.png"
+    },
+    {
+      "task_name": "Dark Oak Planks",
+      "slug": "dark_oak_planks",
+      "area_count": "4",
+      "matched_material": "block/dark_oak_planks.png",
+      "copied_files": "block/dark_oak_planks.png;block/dark_oak_planks_n.png;block/dark_oak_planks_s.png"
+    },
+    {
+      "task_name": "Dark Oak Trapdoor",
+      "slug": "dark_oak_trapdoor",
+      "area_count": "2",
+      "matched_material": "block/dark_oak_trapdoor.png",
+      "copied_files": "block/dark_oak_trapdoor.png;block/dark_oak_trapdoor_n.png;block/dark_oak_trapdoor_s.png"
+    },
+    {
+      "task_name": "Dark Oak Trapdoor",
+      "slug": "dark_oak_trapdoor",
+      "area_count": "2",
+      "matched_material": "item/dark_oak_trapdoor.png",
+      "copied_files": "item/dark_oak_trapdoor.png"
+    },
+    {
+      "task_name": "Dark Oak Wood",
+      "slug": "dark_oak_wood",
+      "area_count": "1",
+      "matched_material": "block/dark_oak_log.png",
+      "copied_files": "block/dark_oak_log.png;block/dark_oak_log_n.png;block/dark_oak_log_s.png"
+    },
+    {
+      "task_name": "Dark Oak Wood",
+      "slug": "dark_oak_wood",
+      "area_count": "1",
+      "matched_material": "block/dark_oak_log_top.png",
+      "copied_files": "block/dark_oak_log_top.png;block/dark_oak_log_top_n.png;block/dark_oak_log_top_s.png"
+    },
+    {
+      "task_name": "Decorative Pot",
+      "slug": "decorative_pot",
+      "area_count": "2",
+      "matched_material": "entity/decorated_pot/decorated_pot_base.png",
+      "copied_files": "entity/decorated_pot/decorated_pot_base.png;entity/decorated_pot/decorated_pot_base_n.png;entity/decorated_pot/decorated_pot_base_s.png"
+    },
+    {
+      "task_name": "Decorative Pot",
+      "slug": "decorative_pot",
+      "area_count": "2",
+      "matched_material": "entity/decorated_pot/decorated_pot_side.png",
+      "copied_files": "entity/decorated_pot/decorated_pot_side.png;entity/decorated_pot/decorated_pot_side_n.png;entity/decorated_pot/decorated_pot_side_s.png"
+    },
+    {
+      "task_name": "Deepslate",
+      "slug": "deepslate",
+      "area_count": "3",
+      "matched_material": "block/deepslate.png",
+      "copied_files": "block/deepslate.png;block/deepslate_n.png;block/deepslate_s.png"
+    },
+    {
+      "task_name": "Deepslate Bricks",
+      "slug": "deepslate_bricks",
+      "area_count": "4",
+      "matched_material": "block/deepslate_bricks.png",
+      "copied_files": "block/deepslate_bricks.png;block/deepslate_bricks_n.png;block/deepslate_bricks_s.png"
+    },
+    {
+      "task_name": "Deepslate Tiles",
+      "slug": "deepslate_tiles",
+      "area_count": "1",
+      "matched_material": "block/deepslate_tiles.png",
+      "copied_files": "block/deepslate_tiles.png;block/deepslate_tiles_n.png;block/deepslate_tiles_s.png"
+    },
+    {
+      "task_name": "Diamond Block",
+      "slug": "diamond_block",
+      "area_count": "1",
+      "matched_material": "block/diamond_block.png",
+      "copied_files": "block/diamond_block.png;block/diamond_block_n.png;block/diamond_block_s.png"
+    },
+    {
+      "task_name": "Diorite",
+      "slug": "diorite",
+      "area_count": "3",
+      "matched_material": "block/diorite.png",
+      "copied_files": "block/diorite.png;block/diorite_n.png;block/diorite_s.png"
+    },
+    {
+      "task_name": "Double Chest",
+      "slug": "double_chest",
+      "area_count": "1",
+      "matched_material": "entity/chest/normal_left.png",
+      "copied_files": "entity/chest/normal_left.png;entity/chest/normal_left_n.png;entity/chest/normal_left_s.png"
+    },
+    {
+      "task_name": "Double Chest",
+      "slug": "double_chest",
+      "area_count": "1",
+      "matched_material": "entity/chest/normal_right.png",
+      "copied_files": "entity/chest/normal_right.png;entity/chest/normal_right_n.png;entity/chest/normal_right_s.png"
+    },
+    {
+      "task_name": "Dragon Egg",
+      "slug": "dragon_egg",
+      "area_count": "1",
+      "matched_material": "block/dragon_egg.png",
+      "copied_files": "block/dragon_egg.png;block/dragon_egg_n.png;block/dragon_egg_s.png"
+    },
+    {
+      "task_name": "Dripstone",
+      "slug": "dripstone",
+      "area_count": "1",
+      "matched_material": "block/dripstone_block.png",
+      "copied_files": "block/dripstone_block.png;block/dripstone_block_n.png;block/dripstone_block_s.png"
+    },
+    {
+      "task_name": "Emerald Block",
+      "slug": "emerald_block",
+      "area_count": "1",
+      "matched_material": "block/emerald_block.png",
+      "copied_files": "block/emerald_block.png;block/emerald_block_n.png;block/emerald_block_s.png"
+    },
+    {
+      "task_name": "End Rod",
+      "slug": "end_rod",
+      "area_count": "1",
+      "matched_material": "block/end_rod.png",
+      "copied_files": "block/end_rod.png;block/end_rod_n.png;block/end_rod_s.png"
+    },
+    {
+      "task_name": "Fern",
+      "slug": "fern",
+      "area_count": "2",
+      "matched_material": "block/fern.png",
+      "copied_files": "block/fern.png;block/fern_s.png"
+    },
+    {
+      "task_name": "Fire Coral",
+      "slug": "fire_coral",
+      "area_count": "1",
+      "matched_material": "block/fire_coral.png",
+      "copied_files": "block/fire_coral.png"
+    },
+    {
+      "task_name": "Fire Coral Block",
+      "slug": "fire_coral_block",
+      "area_count": "2",
+      "matched_material": "block/fire_coral_block.png",
+      "copied_files": "block/fire_coral_block.png;block/fire_coral_block_n.png;block/fire_coral_block_s.png"
+    },
+    {
+      "task_name": "Fire Coral Fan",
+      "slug": "fire_coral_fan",
+      "area_count": "1",
+      "matched_material": "block/fire_coral_fan.png",
+      "copied_files": "block/fire_coral_fan.png"
+    },
+    {
+      "task_name": "Flower Pot",
+      "slug": "flower_pot",
+      "area_count": "2",
+      "matched_material": "block/flower_pot.png",
+      "copied_files": "block/flower_pot.png;block/flower_pot_n.png;block/flower_pot_s.png"
+    },
+    {
+      "task_name": "Flower Pot",
+      "slug": "flower_pot",
+      "area_count": "2",
+      "matched_material": "item/flower_pot.png",
+      "copied_files": "item/flower_pot.png"
+    },
+    {
+      "task_name": "Flowering Azalea",
+      "slug": "flowering_azalea",
+      "area_count": "1",
+      "matched_material": "block/flowering_azalea_leaves.png",
+      "copied_files": "block/flowering_azalea_leaves.png;block/flowering_azalea_leaves_n.png;block/flowering_azalea_leaves_s.png"
+    },
+    {
+      "task_name": "Flowering Azalea",
+      "slug": "flowering_azalea",
+      "area_count": "1",
+      "matched_material": "block/flowering_azalea_side.png",
+      "copied_files": "block/flowering_azalea_side.png;block/flowering_azalea_side_s.png"
+    },
+    {
+      "task_name": "Flowering Azalea",
+      "slug": "flowering_azalea",
+      "area_count": "1",
+      "matched_material": "block/flowering_azalea_top.png",
+      "copied_files": "block/flowering_azalea_top.png;block/flowering_azalea_top_s.png"
+    },
+    {
+      "task_name": "Flowering Azalea Leaves",
+      "slug": "flowering_azalea_leaves",
+      "area_count": "1",
+      "matched_material": "block/flowering_azalea_leaves.png",
+      "copied_files": "block/flowering_azalea_leaves.png;block/flowering_azalea_leaves_n.png;block/flowering_azalea_leaves_s.png"
+    },
+    {
+      "task_name": "Gilded Blackstone",
+      "slug": "gilded_blackstone",
+      "area_count": "2",
+      "matched_material": "block/gilded_blackstone.png",
+      "copied_files": "block/gilded_blackstone.png;block/gilded_blackstone_n.png;block/gilded_blackstone_s.png"
+    },
+    {
+      "task_name": "Glass",
+      "slug": "glass",
+      "area_count": "1",
+      "matched_material": "block/glass.png",
+      "copied_files": "block/glass.png;block/glass_n.png;block/glass_s.png"
+    },
+    {
+      "task_name": "Glow Lichen",
+      "slug": "glow_lichen",
+      "area_count": "1",
+      "matched_material": "block/glow_lichen.png",
+      "copied_files": "block/glow_lichen.png;block/glow_lichen_n.png;block/glow_lichen_s.png"
+    },
+    {
+      "task_name": "Glowstone",
+      "slug": "glowstone",
+      "area_count": "2",
+      "matched_material": "block/glowstone.png",
+      "copied_files": "block/glowstone.png;block/glowstone_n.png;block/glowstone_s.png"
+    },
+    {
+      "task_name": "Gold Block",
+      "slug": "gold_block",
+      "area_count": "2",
+      "matched_material": "block/gold_block.png",
+      "copied_files": "block/gold_block.png;block/gold_block_n.png;block/gold_block_s.png"
+    },
+    {
+      "task_name": "Grass",
+      "slug": "grass",
+      "area_count": "1",
+      "matched_material": "block/grass.png",
+      "copied_files": "block/grass.png"
+    },
+    {
+      "task_name": "Grass",
+      "slug": "grass",
+      "area_count": "1",
+      "matched_material": "block/grass_block_side.png",
+      "copied_files": "block/grass_block_side.png;block/grass_block_side_n.png;block/grass_block_side_s.png"
+    },
+    {
+      "task_name": "Grass",
+      "slug": "grass",
+      "area_count": "1",
+      "matched_material": "block/grass_block_snow.png",
+      "copied_files": "block/grass_block_snow.png;block/grass_block_snow_n.png;block/grass_block_snow_s.png"
+    },
+    {
+      "task_name": "Grass",
+      "slug": "grass",
+      "area_count": "1",
+      "matched_material": "block/grass_block_top.png",
+      "copied_files": "block/grass_block_top.png;block/grass_block_top_n.png;block/grass_block_top_s.png"
+    },
+    {
+      "task_name": "Grass",
+      "slug": "grass",
+      "area_count": "1",
+      "matched_material": "block/short_grass.png",
+      "copied_files": "block/short_grass.png;block/short_grass_n.png;block/short_grass_s.png"
+    },
+    {
+      "task_name": "Gravel",
+      "slug": "gravel",
+      "area_count": "2",
+      "matched_material": "block/gravel.png",
+      "copied_files": "block/gravel.png;block/gravel_n.png;block/gravel_s.png"
+    },
+    {
+      "task_name": "Gray Stained Glass",
+      "slug": "gray_stained_glass",
+      "area_count": "1",
+      "matched_material": "block/gray_stained_glass.png",
+      "copied_files": "block/gray_stained_glass.png;block/gray_stained_glass_n.png;block/gray_stained_glass_s.png"
+    },
+    {
+      "task_name": "Green Concrete Powder",
+      "slug": "green_concrete_powder",
+      "area_count": "1",
+      "matched_material": "block/green_concrete_powder.png",
+      "copied_files": "block/green_concrete_powder.png;block/green_concrete_powder_n.png;block/green_concrete_powder_s.png"
+    },
+    {
+      "task_name": "Hay Bale",
+      "slug": "hay_bale",
+      "area_count": "1",
+      "matched_material": "block/hay_block_side.png",
+      "copied_files": "block/hay_block_side.png;block/hay_block_side_n.png;block/hay_block_side_s.png"
+    },
+    {
+      "task_name": "Hay Bale",
+      "slug": "hay_bale",
+      "area_count": "1",
+      "matched_material": "block/hay_block_top.png",
+      "copied_files": "block/hay_block_top.png;block/hay_block_top_n.png;block/hay_block_top_s.png"
+    },
+    {
+      "task_name": "Heavy Weighted Pressure Plate",
+      "slug": "heavy_weighted_pressure_plate",
+      "area_count": "1",
+      "matched_material": "block/iron_block.png",
+      "copied_files": "block/iron_block.png;block/iron_block_n.png;block/iron_block_s.png"
+    },
+    {
+      "task_name": "Hopper",
+      "slug": "hopper",
+      "area_count": "1",
+      "matched_material": "item/hopper.png",
+      "copied_files": "item/hopper.png"
+    },
+    {
+      "task_name": "Horn Coral",
+      "slug": "horn_coral",
+      "area_count": "1",
+      "matched_material": "block/horn_coral.png",
+      "copied_files": "block/horn_coral.png"
+    },
+    {
+      "task_name": "Horn Coral Block",
+      "slug": "horn_coral_block",
+      "area_count": "2",
+      "matched_material": "block/horn_coral_block.png",
+      "copied_files": "block/horn_coral_block.png;block/horn_coral_block_n.png;block/horn_coral_block_s.png"
+    },
+    {
+      "task_name": "Horn Coral Fan",
+      "slug": "horn_coral_fan",
+      "area_count": "1",
+      "matched_material": "block/horn_coral_fan.png",
+      "copied_files": "block/horn_coral_fan.png"
+    },
+    {
+      "task_name": "Ice",
+      "slug": "ice",
+      "area_count": "1",
+      "matched_material": "block/ice.png",
+      "copied_files": "block/ice.png;block/ice_n.png;block/ice_s.png"
+    },
+    {
+      "task_name": "Iron Bars",
+      "slug": "iron_bars",
+      "area_count": "2",
+      "matched_material": "block/iron_bars.png",
+      "copied_files": "block/iron_bars.png;block/iron_bars_n.png;block/iron_bars_s.png"
+    },
+    {
+      "task_name": "Iron Block",
+      "slug": "iron_block",
+      "area_count": "1",
+      "matched_material": "block/iron_block.png",
+      "copied_files": "block/iron_block.png;block/iron_block_n.png;block/iron_block_s.png"
+    },
+    {
+      "task_name": "Iron Blocks",
+      "slug": "iron_blocks",
+      "area_count": "1",
+      "matched_material": "block/iron_block.png",
+      "copied_files": "block/iron_block.png;block/iron_block_n.png;block/iron_block_s.png"
+    },
+    {
+      "task_name": "Jungle Leaves",
+      "slug": "jungle_leaves",
+      "area_count": "1",
+      "matched_material": "block/jungle_leaves.png",
+      "copied_files": "block/jungle_leaves.png;block/jungle_leaves_n.png;block/jungle_leaves_s.png"
+    },
+    {
+      "task_name": "Jungle Planks",
+      "slug": "jungle_planks",
+      "area_count": "3",
+      "matched_material": "block/jungle_planks.png",
+      "copied_files": "block/jungle_planks.png;block/jungle_planks_n.png;block/jungle_planks_s.png"
+    },
+    {
+      "task_name": "Jungle Trapdoor",
+      "slug": "jungle_trapdoor",
+      "area_count": "1",
+      "matched_material": "block/jungle_trapdoor.png",
+      "copied_files": "block/jungle_trapdoor.png;block/jungle_trapdoor_n.png;block/jungle_trapdoor_s.png"
+    },
+    {
+      "task_name": "Jungle Trapdoor",
+      "slug": "jungle_trapdoor",
+      "area_count": "1",
+      "matched_material": "item/jungle_trapdoor.png",
+      "copied_files": "item/jungle_trapdoor.png"
+    },
+    {
+      "task_name": "Kelp",
+      "slug": "kelp",
+      "area_count": "1",
+      "matched_material": "block/kelp.png",
+      "copied_files": "block/kelp.png"
+    },
+    {
+      "task_name": "Ladder",
+      "slug": "ladder",
+      "area_count": "2",
+      "matched_material": "block/ladder.png",
+      "copied_files": "block/ladder.png;block/ladder_n.png"
+    },
+    {
+      "task_name": "Lantern",
+      "slug": "lantern",
+      "area_count": "3",
+      "matched_material": "block/lantern.png",
+      "copied_files": "block/lantern.png;block/lantern_n.png;block/lantern_s.png"
+    },
+    {
+      "task_name": "Lantern",
+      "slug": "lantern",
+      "area_count": "3",
+      "matched_material": "item/lantern.png",
+      "copied_files": "item/lantern.png"
+    },
+    {
+      "task_name": "Large Amethyst Bud",
+      "slug": "large_amethyst_bud",
+      "area_count": "1",
+      "matched_material": "block/large_amethyst_bud.png",
+      "copied_files": "block/large_amethyst_bud.png;block/large_amethyst_bud_n.png;block/large_amethyst_bud_s.png"
+    },
+    {
+      "task_name": "Large Fern",
+      "slug": "large_fern",
+      "area_count": "1",
+      "matched_material": "block/large_fern_bottom.png",
+      "copied_files": "block/large_fern_bottom.png;block/large_fern_bottom_s.png"
+    },
+    {
+      "task_name": "Large Fern",
+      "slug": "large_fern",
+      "area_count": "1",
+      "matched_material": "block/large_fern_top.png",
+      "copied_files": "block/large_fern_top.png;block/large_fern_top_s.png"
+    },
+    {
+      "task_name": "Lava",
+      "slug": "lava",
+      "area_count": "1",
+      "matched_material": "block/lava_flow.png",
+      "copied_files": "block/lava_flow.png;block/lava_flow_n.png;block/lava_flow_s.png"
+    },
+    {
+      "task_name": "Lava",
+      "slug": "lava",
+      "area_count": "1",
+      "matched_material": "block/lava_still.png",
+      "copied_files": "block/lava_still.png;block/lava_still_n.png;block/lava_still_s.png"
+    },
+    {
+      "task_name": "Lava",
+      "slug": "lava",
+      "area_count": "1",
+      "matched_material": "item/lava_bucket.png",
+      "copied_files": "item/lava_bucket.png"
+    },
+    {
+      "task_name": "Lava",
+      "slug": "lava",
+      "area_count": "1",
+      "matched_material": "item/lava_bucket_base_animation.png",
+      "copied_files": "item/lava_bucket_base_animation.png"
+    },
+    {
+      "task_name": "Lever",
+      "slug": "lever",
+      "area_count": "1",
+      "matched_material": "block/lever.png",
+      "copied_files": "block/lever.png;block/lever_n.png;block/lever_s.png"
+    },
+    {
+      "task_name": "Light Blue Stained Glass",
+      "slug": "light_blue_stained_glass",
+      "area_count": "1",
+      "matched_material": "block/light_blue_stained_glass.png",
+      "copied_files": "block/light_blue_stained_glass.png;block/light_blue_stained_glass_n.png;block/light_blue_stained_glass_s.png"
+    },
+    {
+      "task_name": "Light Gray Stained Glass",
+      "slug": "light_gray_stained_glass",
+      "area_count": "2",
+      "matched_material": "block/light_gray_stained_glass.png",
+      "copied_files": "block/light_gray_stained_glass.png;block/light_gray_stained_glass_n.png;block/light_gray_stained_glass_s.png"
+    },
+    {
+      "task_name": "Light Gray Terracotta",
+      "slug": "light_gray_terracotta",
+      "area_count": "1",
+      "matched_material": "block/light_gray_terracotta.png",
+      "copied_files": "block/light_gray_terracotta.png;block/light_gray_terracotta_n.png;block/light_gray_terracotta_s.png"
+    },
+    {
+      "task_name": "Light Weighted Pressure Plate",
+      "slug": "light_weighted_pressure_plate",
+      "area_count": "1",
+      "matched_material": "block/gold_block.png",
+      "copied_files": "block/gold_block.png;block/gold_block_n.png;block/gold_block_s.png"
+    },
+    {
+      "task_name": "Lightning Rod",
+      "slug": "lightning_rod",
+      "area_count": "1",
+      "matched_material": "block/lightning_rod.png",
+      "copied_files": "block/lightning_rod.png;block/lightning_rod_n.png;block/lightning_rod_s.png"
+    },
+    {
+      "task_name": "Lilac",
+      "slug": "lilac",
+      "area_count": "1",
+      "matched_material": "block/lilac_bottom.png",
+      "copied_files": "block/lilac_bottom.png;block/lilac_bottom_s.png"
+    },
+    {
+      "task_name": "Lilac",
+      "slug": "lilac",
+      "area_count": "1",
+      "matched_material": "block/lilac_top.png",
+      "copied_files": "block/lilac_top.png;block/lilac_top_s.png"
+    },
+    {
+      "task_name": "Lilypad",
+      "slug": "lily_pad",
+      "area_count": "1",
+      "matched_material": "block/lily_pad.png",
+      "copied_files": "block/lily_pad.png;block/lily_pad_n.png;block/lily_pad_s.png"
+    },
+    {
+      "task_name": "Lodestone",
+      "slug": "lodestone",
+      "area_count": "1",
+      "matched_material": "block/lodestone_side.png",
+      "copied_files": "block/lodestone_side.png;block/lodestone_side_n.png;block/lodestone_side_s.png"
+    },
+    {
+      "task_name": "Lodestone",
+      "slug": "lodestone",
+      "area_count": "1",
+      "matched_material": "block/lodestone_top.png",
+      "copied_files": "block/lodestone_top.png;block/lodestone_top_n.png;block/lodestone_top_s.png"
+    },
+    {
+      "task_name": "Magma Block",
+      "slug": "magma_block",
+      "area_count": "1",
+      "matched_material": "block/magma.png",
+      "copied_files": "block/magma.png;block/magma_n.png;block/magma_s.png"
+    },
+    {
+      "task_name": "Mangrove Planks",
+      "slug": "mangrove_planks",
+      "area_count": "2",
+      "matched_material": "block/mangrove_planks.png",
+      "copied_files": "block/mangrove_planks.png;block/mangrove_planks_n.png;block/mangrove_planks_s.png"
+    },
+    {
+      "task_name": "Mangrove Trapdoor",
+      "slug": "mangrove_trapdoor",
+      "area_count": "2",
+      "matched_material": "block/mangrove_trapdoor.png",
+      "copied_files": "block/mangrove_trapdoor.png;block/mangrove_trapdoor_n.png;block/mangrove_trapdoor_s.png"
+    },
+    {
+      "task_name": "Mangrove Trapdoor",
+      "slug": "mangrove_trapdoor",
+      "area_count": "2",
+      "matched_material": "item/mangrove_trapdoor.png",
+      "copied_files": "item/mangrove_trapdoor.png"
+    },
+    {
+      "task_name": "Mangrove Wood",
+      "slug": "mangrove_wood",
+      "area_count": "1",
+      "matched_material": "block/mangrove_log.png",
+      "copied_files": "block/mangrove_log.png;block/mangrove_log_n.png;block/mangrove_log_s.png"
+    },
+    {
+      "task_name": "Mangrove Wood",
+      "slug": "mangrove_wood",
+      "area_count": "1",
+      "matched_material": "block/mangrove_log_top.png",
+      "copied_files": "block/mangrove_log_top.png;block/mangrove_log_top_n.png;block/mangrove_log_top_s.png"
+    },
+    {
+      "task_name": "Medium Amethyst Bud",
+      "slug": "medium_amethyst_bud",
+      "area_count": "1",
+      "matched_material": "block/medium_amethyst_bud.png",
+      "copied_files": "block/medium_amethyst_bud.png;block/medium_amethyst_bud_n.png;block/medium_amethyst_bud_s.png"
+    },
+    {
+      "task_name": "Moss Block",
+      "slug": "moss_block",
+      "area_count": "1",
+      "matched_material": "block/moss_block.png",
+      "copied_files": "block/moss_block.png;block/moss_block_n.png;block/moss_block_s.png"
+    },
+    {
+      "task_name": "Moss Carpet",
+      "slug": "moss_carpet",
+      "area_count": "1",
+      "matched_material": "block/pale_moss_carpet_side_small.png",
+      "copied_files": "block/pale_moss_carpet_side_small.png;block/pale_moss_carpet_side_small_n.png;block/pale_moss_carpet_side_small_s.png"
+    },
+    {
+      "task_name": "Moss Carpet",
+      "slug": "moss_carpet",
+      "area_count": "1",
+      "matched_material": "block/pale_moss_carpet_side_tall.png",
+      "copied_files": "block/pale_moss_carpet_side_tall.png;block/pale_moss_carpet_side_tall_n.png;block/pale_moss_carpet_side_tall_s.png"
+    },
+    {
+      "task_name": "Mossy Cobblestone",
+      "slug": "mossy_cobblestone",
+      "area_count": "2",
+      "matched_material": "block/mossy_cobblestone.png",
+      "copied_files": "block/mossy_cobblestone.png;block/mossy_cobblestone_n.png;block/mossy_cobblestone_s.png"
+    },
+    {
+      "task_name": "Mossy Stone Bricks",
+      "slug": "mossy_stone_bricks",
+      "area_count": "2",
+      "matched_material": "block/mossy_stone_bricks.png",
+      "copied_files": "block/mossy_stone_bricks.png;block/mossy_stone_bricks_n.png;block/mossy_stone_bricks_s.png"
+    },
+    {
+      "task_name": "Mud Bricks",
+      "slug": "mud_bricks",
+      "area_count": "1",
+      "matched_material": "block/mud_bricks.png",
+      "copied_files": "block/mud_bricks.png;block/mud_bricks_n.png;block/mud_bricks_s.png"
+    },
+    {
+      "task_name": "Mushroom Stem",
+      "slug": "mushroom_stem",
+      "area_count": "1",
+      "matched_material": "block/mushroom_stem.png",
+      "copied_files": "block/mushroom_stem.png;block/mushroom_stem_n.png;block/mushroom_stem_s.png"
+    },
+    {
+      "task_name": "Nether Bricks",
+      "slug": "nether_bricks",
+      "area_count": "1",
+      "matched_material": "block/nether_bricks.png",
+      "copied_files": "block/nether_bricks.png;block/nether_bricks_n.png;block/nether_bricks_s.png"
+    },
+    {
+      "task_name": "Netherite Block",
+      "slug": "netherite_block",
+      "area_count": "1",
+      "matched_material": "block/netherite_block.png",
+      "copied_files": "block/netherite_block.png;block/netherite_block_n.png;block/netherite_block_s.png"
+    },
+    {
+      "task_name": "Noteblock",
+      "slug": "noteblock",
+      "area_count": "1",
+      "matched_material": "block/note_block.png",
+      "copied_files": "block/note_block.png;block/note_block_n.png;block/note_block_s.png"
+    },
+    {
+      "task_name": "Oak Leaves",
+      "slug": "oak_leaves",
+      "area_count": "2",
+      "matched_material": "block/oak_leaves.png",
+      "copied_files": "block/oak_leaves.png;block/oak_leaves_n.png;block/oak_leaves_s.png"
+    },
+    {
+      "task_name": "Oak Log",
+      "slug": "oak_log",
+      "area_count": "2",
+      "matched_material": "block/oak_log.png",
+      "copied_files": "block/oak_log.png;block/oak_log_n.png;block/oak_log_s.png"
+    },
+    {
+      "task_name": "Oak Planks",
+      "slug": "oak_planks",
+      "area_count": "3",
+      "matched_material": "block/oak_planks.png",
+      "copied_files": "block/oak_planks.png;block/oak_planks_n.png;block/oak_planks_s.png"
+    },
+    {
+      "task_name": "Oak Sapling",
+      "slug": "oak_sapling",
+      "area_count": "1",
+      "matched_material": "block/oak_sapling.png",
+      "copied_files": "block/oak_sapling.png;block/oak_sapling_s.png"
+    },
+    {
+      "task_name": "Oak Trapdoor",
+      "slug": "oak_trapdoor",
+      "area_count": "2",
+      "matched_material": "block/oak_trapdoor.png",
+      "copied_files": "block/oak_trapdoor.png;block/oak_trapdoor_n.png;block/oak_trapdoor_s.png"
+    },
+    {
+      "task_name": "Oak Trapdoor",
+      "slug": "oak_trapdoor",
+      "area_count": "2",
+      "matched_material": "item/oak_trapdoor.png",
+      "copied_files": "item/oak_trapdoor.png"
+    },
+    {
+      "task_name": "Oak Wood",
+      "slug": "oak_wood",
+      "area_count": "2",
+      "matched_material": "block/oak_log.png",
+      "copied_files": "block/oak_log.png;block/oak_log_n.png;block/oak_log_s.png"
+    },
+    {
+      "task_name": "Oak Wood",
+      "slug": "oak_wood",
+      "area_count": "2",
+      "matched_material": "block/oak_log_top.png",
+      "copied_files": "block/oak_log_top.png;block/oak_log_top_n.png;block/oak_log_top_s.png"
+    },
+    {
+      "task_name": "Ochre Froglight",
+      "slug": "ochre_froglight",
+      "area_count": "3",
+      "matched_material": "block/ochre_froglight_side.png",
+      "copied_files": "block/ochre_froglight_side.png;block/ochre_froglight_side_n.png;block/ochre_froglight_side_s.png"
+    },
+    {
+      "task_name": "Ochre Froglight",
+      "slug": "ochre_froglight",
+      "area_count": "3",
+      "matched_material": "block/ochre_froglight_top.png",
+      "copied_files": "block/ochre_froglight_top.png;block/ochre_froglight_top_n.png;block/ochre_froglight_top_s.png"
+    },
+    {
+      "task_name": "Orange Stained Glass",
+      "slug": "orange_stained_glass",
+      "area_count": "2",
+      "matched_material": "block/orange_stained_glass.png",
+      "copied_files": "block/orange_stained_glass.png;block/orange_stained_glass_n.png;block/orange_stained_glass_s.png"
+    },
+    {
+      "task_name": "Oxidised Copper",
+      "slug": "oxidized_copper",
+      "area_count": "1",
+      "matched_material": "block/oxidized_copper.png",
+      "copied_files": "block/oxidized_copper.png;block/oxidized_copper_n.png;block/oxidized_copper_s.png"
+    },
+    {
+      "task_name": "Packed Ice",
+      "slug": "packed_ice",
+      "area_count": "2",
+      "matched_material": "block/packed_ice.png",
+      "copied_files": "block/packed_ice.png;block/packed_ice_n.png;block/packed_ice_s.png"
+    },
+    {
+      "task_name": "Pale Moss Block",
+      "slug": "pale_moss_block",
+      "area_count": "1",
+      "matched_material": "block/pale_moss.png",
+      "copied_files": "block/pale_moss.png;block/pale_moss_n.png;block/pale_moss_s.png"
+    },
+    {
+      "task_name": "Pale Oak Planks",
+      "slug": "pale_oak_planks",
+      "area_count": "2",
+      "matched_material": "block/pale_oak_planks.png",
+      "copied_files": "block/pale_oak_planks.png;block/pale_oak_planks_n.png;block/pale_oak_planks_s.png"
+    },
+    {
+      "task_name": "Pale Oak Trapdoor",
+      "slug": "pale_oak_trapdoor",
+      "area_count": "2",
+      "matched_material": "block/pale_oak_trapdoor.png",
+      "copied_files": "block/pale_oak_trapdoor.png;block/pale_oak_trapdoor_n.png;block/pale_oak_trapdoor_s.png"
+    },
+    {
+      "task_name": "Pale Oak Wood",
+      "slug": "pale_oak_wood",
+      "area_count": "1",
+      "matched_material": "block/pale_oak_log.png",
+      "copied_files": "block/pale_oak_log.png;block/pale_oak_log_n.png;block/pale_oak_log_s.png"
+    },
+    {
+      "task_name": "Pale Oak Wood",
+      "slug": "pale_oak_wood",
+      "area_count": "1",
+      "matched_material": "block/pale_oak_log_top.png",
+      "copied_files": "block/pale_oak_log_top.png;block/pale_oak_log_top_n.png;block/pale_oak_log_top_s.png"
+    },
+    {
+      "task_name": "Pink Petals 1",
+      "slug": "pink_petals_1",
+      "area_count": "1",
+      "matched_material": "block/pink_petals.png",
+      "copied_files": "block/pink_petals.png;block/pink_petals_n.png;block/pink_petals_s.png"
+    },
+    {
+      "task_name": "Pink Petals 2",
+      "slug": "pink_petals_2",
+      "area_count": "1",
+      "matched_material": "block/pink_petals.png",
+      "copied_files": "block/pink_petals.png;block/pink_petals_n.png;block/pink_petals_s.png"
+    },
+    {
+      "task_name": "Pink Petals 3",
+      "slug": "pink_petals_3",
+      "area_count": "1",
+      "matched_material": "block/pink_petals.png",
+      "copied_files": "block/pink_petals.png;block/pink_petals_n.png;block/pink_petals_s.png"
+    },
+    {
+      "task_name": "Pink Petals 4",
+      "slug": "pink_petals_4",
+      "area_count": "1",
+      "matched_material": "block/pink_petals.png",
+      "copied_files": "block/pink_petals.png;block/pink_petals_n.png;block/pink_petals_s.png"
+    },
+    {
+      "task_name": "Pink Stained Glass",
+      "slug": "pink_stained_glass",
+      "area_count": "2",
+      "matched_material": "block/pink_stained_glass.png",
+      "copied_files": "block/pink_stained_glass.png;block/pink_stained_glass_n.png;block/pink_stained_glass_s.png"
+    },
+    {
+      "task_name": "Pink Terracotta",
+      "slug": "pink_terracotta",
+      "area_count": "1",
+      "matched_material": "block/pink_terracotta.png",
+      "copied_files": "block/pink_terracotta.png;block/pink_terracotta_n.png;block/pink_terracotta_s.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_down_base.png",
+      "copied_files": "block/pointed_dripstone_down_base.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_down_frustum.png",
+      "copied_files": "block/pointed_dripstone_down_frustum.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_down_middle.png",
+      "copied_files": "block/pointed_dripstone_down_middle.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_down_tip.png",
+      "copied_files": "block/pointed_dripstone_down_tip.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_down_tip_merge.png",
+      "copied_files": "block/pointed_dripstone_down_tip_merge.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_up_base.png",
+      "copied_files": "block/pointed_dripstone_up_base.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_up_frustum.png",
+      "copied_files": "block/pointed_dripstone_up_frustum.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_up_middle.png",
+      "copied_files": "block/pointed_dripstone_up_middle.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_up_tip.png",
+      "copied_files": "block/pointed_dripstone_up_tip.png"
+    },
+    {
+      "task_name": "Pointed Dripstone",
+      "slug": "pointed_dripstone",
+      "area_count": "1",
+      "matched_material": "block/pointed_dripstone_up_tip_merge.png",
+      "copied_files": "block/pointed_dripstone_up_tip_merge.png"
+    },
+    {
+      "task_name": "Polished Andesite",
+      "slug": "polished_andesite",
+      "area_count": "3",
+      "matched_material": "block/polished_andesite.png",
+      "copied_files": "block/polished_andesite.png;block/polished_andesite_n.png;block/polished_andesite_s.png"
+    },
+    {
+      "task_name": "Polished Blackstone",
+      "slug": "polished_blackstone",
+      "area_count": "2",
+      "matched_material": "block/polished_blackstone.png",
+      "copied_files": "block/polished_blackstone.png;block/polished_blackstone_n.png;block/polished_blackstone_s.png"
+    },
+    {
+      "task_name": "Polished Deepslate",
+      "slug": "polished_deepslate",
+      "area_count": "2",
+      "matched_material": "block/polished_deepslate.png",
+      "copied_files": "block/polished_deepslate.png;block/polished_deepslate_n.png;block/polished_deepslate_s.png"
+    },
+    {
+      "task_name": "Polished Diorite",
+      "slug": "polished_diorite",
+      "area_count": "3",
+      "matched_material": "block/polished_diorite.png",
+      "copied_files": "block/polished_diorite.png;block/polished_diorite_n.png;block/polished_diorite_s.png"
+    },
+    {
+      "task_name": "Polished Tuff",
+      "slug": "polished_tuff",
+      "area_count": "2",
+      "matched_material": "block/polished_tuff.png",
+      "copied_files": "block/polished_tuff.png;block/polished_tuff_n.png;block/polished_tuff_s.png"
+    },
+    {
+      "task_name": "Poppy",
+      "slug": "poppy",
+      "area_count": "1",
+      "matched_material": "block/poppy.png",
+      "copied_files": "block/poppy.png;block/poppy_s.png"
+    },
+    {
+      "task_name": "Purple Glazed Terracotta",
+      "slug": "purple_glazed_terracotta",
+      "area_count": "1",
+      "matched_material": "block/purple_glazed_terracotta.png",
+      "copied_files": "block/purple_glazed_terracotta.png;block/purple_glazed_terracotta_n.png;block/purple_glazed_terracotta_s.png"
+    },
+    {
+      "task_name": "Purple Stained Glass",
+      "slug": "purple_stained_glass",
+      "area_count": "1",
+      "matched_material": "block/purple_stained_glass.png",
+      "copied_files": "block/purple_stained_glass.png;block/purple_stained_glass_n.png;block/purple_stained_glass_s.png"
+    },
+    {
+      "task_name": "Quartz Bricks",
+      "slug": "quartz_bricks",
+      "area_count": "1",
+      "matched_material": "block/quartz_bricks.png",
+      "copied_files": "block/quartz_bricks.png;block/quartz_bricks_n.png;block/quartz_bricks_s.png"
+    },
+    {
+      "task_name": "Rail",
+      "slug": "rail",
+      "area_count": "1",
+      "matched_material": "block/rail.png",
+      "copied_files": "block/rail.png;block/rail_n.png;block/rail_s.png"
+    },
+    {
+      "task_name": "Red Mushroom Block",
+      "slug": "red_mushroom_block",
+      "area_count": "1",
+      "matched_material": "block/red_mushroom_block.png",
+      "copied_files": "block/red_mushroom_block.png;block/red_mushroom_block_n.png;block/red_mushroom_block_s.png"
+    },
+    {
+      "task_name": "Red Stained Glass",
+      "slug": "red_stained_glass",
+      "area_count": "1",
+      "matched_material": "block/red_stained_glass.png",
+      "copied_files": "block/red_stained_glass.png;block/red_stained_glass_n.png;block/red_stained_glass_s.png"
+    },
+    {
+      "task_name": "Red Terracotta",
+      "slug": "red_terracotta",
+      "area_count": "1",
+      "matched_material": "block/red_terracotta.png",
+      "copied_files": "block/red_terracotta.png;block/red_terracotta_n.png;block/red_terracotta_s.png"
+    },
+    {
+      "task_name": "Red Wool",
+      "slug": "red_wool",
+      "area_count": "1",
+      "matched_material": "block/red_wool.png",
+      "copied_files": "block/red_wool.png;block/red_wool_n.png;block/red_wool_s.png"
+    },
+    {
+      "task_name": "Redstone",
+      "slug": "redstone",
+      "area_count": "1",
+      "matched_material": "block/redstone_block.png",
+      "copied_files": "block/redstone_block.png;block/redstone_block_n.png;block/redstone_block_s.png"
+    },
+    {
+      "task_name": "Redstone",
+      "slug": "redstone",
+      "area_count": "1",
+      "matched_material": "block/redstone_dust_dot.png",
+      "copied_files": "block/redstone_dust_dot.png"
+    },
+    {
+      "task_name": "Redstone",
+      "slug": "redstone",
+      "area_count": "1",
+      "matched_material": "item/redstone.png",
+      "copied_files": "item/redstone.png"
+    },
+    {
+      "task_name": "Redstone Torch",
+      "slug": "redstone_torch",
+      "area_count": "1",
+      "matched_material": "block/redstone_torch.png",
+      "copied_files": "block/redstone_torch.png;block/redstone_torch_n.png;block/redstone_torch_s.png"
+    },
+    {
+      "task_name": "Sand",
+      "slug": "sand",
+      "area_count": "2",
+      "matched_material": "block/sand.png",
+      "copied_files": "block/sand.png;block/sand_n.png;block/sand_s.png"
+    },
+    {
+      "task_name": "Sandstone",
+      "slug": "sandstone",
+      "area_count": "2",
+      "matched_material": "block/sandstone.png",
+      "copied_files": "block/sandstone.png;block/sandstone_n.png;block/sandstone_s.png"
+    },
+    {
+      "task_name": "Scaffolding",
+      "slug": "scaffolding",
+      "area_count": "1",
+      "matched_material": "block/scaffolding_bottom.png",
+      "copied_files": "block/scaffolding_bottom.png;block/scaffolding_bottom_n.png;block/scaffolding_bottom_s.png"
+    },
+    {
+      "task_name": "Scaffolding",
+      "slug": "scaffolding",
+      "area_count": "1",
+      "matched_material": "block/scaffolding_side.png",
+      "copied_files": "block/scaffolding_side.png;block/scaffolding_side_n.png;block/scaffolding_side_s.png"
+    },
+    {
+      "task_name": "Scaffolding",
+      "slug": "scaffolding",
+      "area_count": "1",
+      "matched_material": "block/scaffolding_top.png",
+      "copied_files": "block/scaffolding_top.png;block/scaffolding_top_n.png;block/scaffolding_top_s.png"
+    },
+    {
+      "task_name": "Sea Pickle",
+      "slug": "sea_pickle",
+      "area_count": "2",
+      "matched_material": "block/sea_pickle.png",
+      "copied_files": "block/sea_pickle.png"
+    },
+    {
+      "task_name": "Seagrass",
+      "slug": "seagrass",
+      "area_count": "1",
+      "matched_material": "block/seagrass.png",
+      "copied_files": "block/seagrass.png"
+    },
+    {
+      "task_name": "Short Grass",
+      "slug": "short_grass",
+      "area_count": "2",
+      "matched_material": "block/short_grass.png",
+      "copied_files": "block/short_grass.png;block/short_grass_n.png;block/short_grass_s.png"
+    },
+    {
+      "task_name": "Shroomlight",
+      "slug": "shroomlight",
+      "area_count": "1",
+      "matched_material": "block/shroomlight.png",
+      "copied_files": "block/shroomlight.png;block/shroomlight_n.png;block/shroomlight_s.png"
+    },
+    {
+      "task_name": "Skeleton Skull",
+      "slug": "skeleton_skull",
+      "area_count": "2",
+      "matched_material": "entity/skeleton/skeleton.png",
+      "copied_files": "entity/skeleton/skeleton.png;entity/skeleton/skeleton_n.png;entity/skeleton/skeleton_s.png"
+    },
+    {
+      "task_name": "Smooth Quartz Block",
+      "slug": "smooth_quartz_block",
+      "area_count": "1",
+      "matched_material": "block/quartz_block_bottom.png",
+      "copied_files": "block/quartz_block_bottom.png;block/quartz_block_bottom_n.png;block/quartz_block_bottom_s.png"
+    },
+    {
+      "task_name": "Smooth Quartz Block",
+      "slug": "smooth_quartz_block",
+      "area_count": "1",
+      "matched_material": "block/quartz_block_side.png",
+      "copied_files": "block/quartz_block_side.png;block/quartz_block_side_n.png;block/quartz_block_side_s.png"
+    },
+    {
+      "task_name": "Smooth Quartz Block",
+      "slug": "smooth_quartz_block",
+      "area_count": "1",
+      "matched_material": "block/quartz_block_top.png",
+      "copied_files": "block/quartz_block_top.png;block/quartz_block_top_n.png;block/quartz_block_top_s.png"
+    },
+    {
+      "task_name": "Smooth Stone",
+      "slug": "smooth_stone",
+      "area_count": "1",
+      "matched_material": "block/smooth_stone.png",
+      "copied_files": "block/smooth_stone.png;block/smooth_stone_n.png;block/smooth_stone_s.png"
+    },
+    {
+      "task_name": "Smooth Stone Slab",
+      "slug": "smooth_stone_slab",
+      "area_count": "1",
+      "matched_material": "block/smooth_stone.png",
+      "copied_files": "block/smooth_stone.png;block/smooth_stone_n.png;block/smooth_stone_s.png"
+    },
+    {
+      "task_name": "Smooth Stone Slab",
+      "slug": "smooth_stone_slab",
+      "area_count": "1",
+      "matched_material": "block/smooth_stone_slab_side.png",
+      "copied_files": "block/smooth_stone_slab_side.png;block/smooth_stone_slab_side_n.png;block/smooth_stone_slab_side_s.png"
+    },
+    {
+      "task_name": "Snow Block",
+      "slug": "snow_block",
+      "area_count": "1",
+      "matched_material": "block/snow.png",
+      "copied_files": "block/snow.png;block/snow_n.png;block/snow_s.png"
+    },
+    {
+      "task_name": "Snow Block",
+      "slug": "snow_block",
+      "area_count": "1",
+      "matched_material": "entity/villager/type/snow.png",
+      "copied_files": "entity/villager/type/snow.png"
+    },
+    {
+      "task_name": "Snow Block",
+      "slug": "snow_block",
+      "area_count": "1",
+      "matched_material": "entity/zombie_villager/type/snow.png",
+      "copied_files": "entity/zombie_villager/type/snow.png"
+    },
+    {
+      "task_name": "Soul Torch",
+      "slug": "soul_torch",
+      "area_count": "1",
+      "matched_material": "block/soul_torch.png",
+      "copied_files": "block/soul_torch.png;block/soul_torch_n.png;block/soul_torch_s.png"
+    },
+    {
+      "task_name": "Soul Torch",
+      "slug": "soul_torch",
+      "area_count": "1",
+      "matched_material": "block/torch/soul_torch.png",
+      "copied_files": "block/torch/soul_torch.png"
+    },
+    {
+      "task_name": "Spruce Door",
+      "slug": "spruce_door",
+      "area_count": "2",
+      "matched_material": "item/spruce_door.png",
+      "copied_files": "item/spruce_door.png"
+    },
+    {
+      "task_name": "Spruce Leaves",
+      "slug": "spruce_leaves",
+      "area_count": "1",
+      "matched_material": "block/spruce_leaves.png",
+      "copied_files": "block/spruce_leaves.png;block/spruce_leaves_n.png;block/spruce_leaves_s.png"
+    },
+    {
+      "task_name": "Spruce Log",
+      "slug": "spruce_log",
+      "area_count": "1",
+      "matched_material": "block/spruce_log.png",
+      "copied_files": "block/spruce_log.png;block/spruce_log_n.png;block/spruce_log_s.png"
+    },
+    {
+      "task_name": "Spruce Planks",
+      "slug": "spruce_planks",
+      "area_count": "7",
+      "matched_material": "block/spruce_planks.png",
+      "copied_files": "block/spruce_planks.png;block/spruce_planks_n.png;block/spruce_planks_s.png"
+    },
+    {
+      "task_name": "Spruce Trapdoor",
+      "slug": "spruce_trapdoor",
+      "area_count": "1",
+      "matched_material": "block/spruce_trapdoor.png",
+      "copied_files": "block/spruce_trapdoor.png;block/spruce_trapdoor_n.png;block/spruce_trapdoor_s.png"
+    },
+    {
+      "task_name": "Spruce Trapdoor",
+      "slug": "spruce_trapdoor",
+      "area_count": "1",
+      "matched_material": "item/spruce_trapdoor.png",
+      "copied_files": "item/spruce_trapdoor.png"
+    },
+    {
+      "task_name": "Spruce Wood",
+      "slug": "spruce_wood",
+      "area_count": "2",
+      "matched_material": "block/spruce_log.png",
+      "copied_files": "block/spruce_log.png;block/spruce_log_n.png;block/spruce_log_s.png"
+    },
+    {
+      "task_name": "Spruce Wood",
+      "slug": "spruce_wood",
+      "area_count": "2",
+      "matched_material": "block/spruce_log_top.png",
+      "copied_files": "block/spruce_log_top.png;block/spruce_log_top_n.png;block/spruce_log_top_s.png"
+    },
+    {
+      "task_name": "Sticky Piston",
+      "slug": "sticky_piston",
+      "area_count": "1",
+      "matched_material": "block/piston_bottom.png",
+      "copied_files": "block/piston_bottom.png;block/piston_bottom_n.png;block/piston_bottom_s.png"
+    },
+    {
+      "task_name": "Sticky Piston",
+      "slug": "sticky_piston",
+      "area_count": "1",
+      "matched_material": "block/piston_side.png",
+      "copied_files": "block/piston_side.png;block/piston_side_n.png;block/piston_side_s.png"
+    },
+    {
+      "task_name": "Sticky Piston",
+      "slug": "sticky_piston",
+      "area_count": "1",
+      "matched_material": "block/piston_top_sticky.png",
+      "copied_files": "block/piston_top_sticky.png;block/piston_top_sticky_n.png;block/piston_top_sticky_s.png"
+    },
+    {
+      "task_name": "Stone",
+      "slug": "stone",
+      "area_count": "3",
+      "matched_material": "block/stone.png",
+      "copied_files": "block/stone.png;block/stone_n.png;block/stone_s.png"
+    },
+    {
+      "task_name": "Stone",
+      "slug": "stone",
+      "area_count": "3",
+      "matched_material": "entity/villager/profession_level/stone.png",
+      "copied_files": "entity/villager/profession_level/stone.png;entity/villager/profession_level/stone_n.png;entity/villager/profession_level/stone_s.png"
+    },
+    {
+      "task_name": "Stone",
+      "slug": "stone",
+      "area_count": "3",
+      "matched_material": "entity/zombie_villager/profession_level/stone.png",
+      "copied_files": "entity/zombie_villager/profession_level/stone.png;entity/zombie_villager/profession_level/stone_n.png;entity/zombie_villager/profession_level/stone_s.png"
+    },
+    {
+      "task_name": "Stone Brick",
+      "slug": "stone_brick",
+      "area_count": "1",
+      "matched_material": "block/stone_bricks.png",
+      "copied_files": "block/stone_bricks.png;block/stone_bricks_n.png;block/stone_bricks_s.png"
+    },
+    {
+      "task_name": "Stone Bricks",
+      "slug": "stone_bricks",
+      "area_count": "3",
+      "matched_material": "block/stone_bricks.png",
+      "copied_files": "block/stone_bricks.png;block/stone_bricks_n.png;block/stone_bricks_s.png"
+    },
+    {
+      "task_name": "Stripped Birch Wood",
+      "slug": "stripped_birch_wood",
+      "area_count": "1",
+      "matched_material": "block/stripped_birch_log.png",
+      "copied_files": "block/stripped_birch_log.png;block/stripped_birch_log_n.png;block/stripped_birch_log_s.png"
+    },
+    {
+      "task_name": "Stripped Birch Wood",
+      "slug": "stripped_birch_wood",
+      "area_count": "1",
+      "matched_material": "block/stripped_birch_log_top.png",
+      "copied_files": "block/stripped_birch_log_top.png;block/stripped_birch_log_top_n.png;block/stripped_birch_log_top_s.png"
+    },
+    {
+      "task_name": "Stripped Dark Oak Wood",
+      "slug": "stripped_dark_oak_wood",
+      "area_count": "2",
+      "matched_material": "block/stripped_dark_oak_log.png",
+      "copied_files": "block/stripped_dark_oak_log.png;block/stripped_dark_oak_log_n.png;block/stripped_dark_oak_log_s.png"
+    },
+    {
+      "task_name": "Stripped Dark Oak Wood",
+      "slug": "stripped_dark_oak_wood",
+      "area_count": "2",
+      "matched_material": "block/stripped_dark_oak_log_top.png",
+      "copied_files": "block/stripped_dark_oak_log_top.png;block/stripped_dark_oak_log_top_n.png;block/stripped_dark_oak_log_top_s.png"
+    },
+    {
+      "task_name": "Stripped Oak Wood",
+      "slug": "stripped_oak_wood",
+      "area_count": "2",
+      "matched_material": "block/stripped_oak_log.png",
+      "copied_files": "block/stripped_oak_log.png;block/stripped_oak_log_n.png;block/stripped_oak_log_s.png"
+    },
+    {
+      "task_name": "Stripped Oak Wood",
+      "slug": "stripped_oak_wood",
+      "area_count": "2",
+      "matched_material": "block/stripped_oak_log_top.png",
+      "copied_files": "block/stripped_oak_log_top.png;block/stripped_oak_log_top_n.png;block/stripped_oak_log_top_s.png"
+    },
+    {
+      "task_name": "Stripped Pale Oak Wood",
+      "slug": "stripped_pale_oak_wood",
+      "area_count": "1",
+      "matched_material": "block/stripped_pale_oak_log.png",
+      "copied_files": "block/stripped_pale_oak_log.png;block/stripped_pale_oak_log_n.png;block/stripped_pale_oak_log_s.png"
+    },
+    {
+      "task_name": "Stripped Pale Oak Wood",
+      "slug": "stripped_pale_oak_wood",
+      "area_count": "1",
+      "matched_material": "block/stripped_pale_oak_log_top.png",
+      "copied_files": "block/stripped_pale_oak_log_top.png;block/stripped_pale_oak_log_top_n.png;block/stripped_pale_oak_log_top_s.png"
+    },
+    {
+      "task_name": "Stripped Spruce Log",
+      "slug": "stripped_spruce_log",
+      "area_count": "1",
+      "matched_material": "block/stripped_spruce_log.png",
+      "copied_files": "block/stripped_spruce_log.png;block/stripped_spruce_log_n.png;block/stripped_spruce_log_s.png"
+    },
+    {
+      "task_name": "Stripped Spruce Wood",
+      "slug": "stripped_spruce_wood",
+      "area_count": "3",
+      "matched_material": "block/stripped_spruce_log.png",
+      "copied_files": "block/stripped_spruce_log.png;block/stripped_spruce_log_n.png;block/stripped_spruce_log_s.png"
+    },
+    {
+      "task_name": "Stripped Spruce Wood",
+      "slug": "stripped_spruce_wood",
+      "area_count": "3",
+      "matched_material": "block/stripped_spruce_log_top.png",
+      "copied_files": "block/stripped_spruce_log_top.png;block/stripped_spruce_log_top_n.png;block/stripped_spruce_log_top_s.png"
+    },
+    {
+      "task_name": "Stripped Warped Hyphae",
+      "slug": "stripped_warped_hyphae",
+      "area_count": "1",
+      "matched_material": "block/stripped_warped_stem.png",
+      "copied_files": "block/stripped_warped_stem.png;block/stripped_warped_stem_n.png;block/stripped_warped_stem_s.png"
+    },
+    {
+      "task_name": "Stripped Warped Hyphae",
+      "slug": "stripped_warped_hyphae",
+      "area_count": "1",
+      "matched_material": "block/stripped_warped_stem_top.png",
+      "copied_files": "block/stripped_warped_stem_top.png;block/stripped_warped_stem_top_n.png;block/stripped_warped_stem_top_s.png"
+    },
+    {
+      "task_name": "Sunflower",
+      "slug": "sunflower",
+      "area_count": "1",
+      "matched_material": "block/sunflower_back.png",
+      "copied_files": "block/sunflower_back.png;block/sunflower_back_s.png"
+    },
+    {
+      "task_name": "Sunflower",
+      "slug": "sunflower",
+      "area_count": "1",
+      "matched_material": "block/sunflower_bottom.png",
+      "copied_files": "block/sunflower_bottom.png;block/sunflower_bottom_s.png"
+    },
+    {
+      "task_name": "Sunflower",
+      "slug": "sunflower",
+      "area_count": "1",
+      "matched_material": "block/sunflower_front.png",
+      "copied_files": "block/sunflower_front.png;block/sunflower_front_s.png"
+    },
+    {
+      "task_name": "Sunflower",
+      "slug": "sunflower",
+      "area_count": "1",
+      "matched_material": "block/sunflower_top.png",
+      "copied_files": "block/sunflower_top.png;block/sunflower_top_s.png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/grass/grass_grass_tall/tall_grass_atlas-a.png",
+      "copied_files": "block/grass/grass_grass_tall/tall_grass_atlas-a.png;block/grass/grass_grass_tall/tall_grass_atlas-a_n.png;block/grass/grass_grass_tall/tall_grass_atlas-a_s.png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/grass/grass_grass_tall/tall_grass_atlas-b.png",
+      "copied_files": "block/grass/grass_grass_tall/tall_grass_atlas-b.png;block/grass/grass_grass_tall/tall_grass_atlas-b_s.png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/grass/grass_grass_tall/tall_grass_atlas-b_n .png",
+      "copied_files": "block/grass/grass_grass_tall/tall_grass_atlas-b_n .png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/grass/grass_grass_tall/tall_grass_atlas.png",
+      "copied_files": "block/grass/grass_grass_tall/tall_grass_atlas.png;block/grass/grass_grass_tall/tall_grass_atlas_n.png;block/grass/grass_grass_tall/tall_grass_atlas_s.png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/tall_grass_atlas-a.png",
+      "copied_files": "block/tall_grass_atlas-a.png;block/tall_grass_atlas-a_n.png;block/tall_grass_atlas-a_s.png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/tall_grass_atlas-b.png",
+      "copied_files": "block/tall_grass_atlas-b.png;block/tall_grass_atlas-b_s.png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/tall_grass_atlas-b_n .png",
+      "copied_files": "block/tall_grass_atlas-b_n .png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/tall_grass_atlas.png",
+      "copied_files": "block/tall_grass_atlas.png;block/tall_grass_atlas_n.png;block/tall_grass_atlas_s.png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/tall_grass_bottom.png",
+      "copied_files": "block/tall_grass_bottom.png;block/tall_grass_bottom_n.png;block/tall_grass_bottom_s.png"
+    },
+    {
+      "task_name": "Tall Grass",
+      "slug": "tall_grass",
+      "area_count": "2",
+      "matched_material": "block/tall_grass_top.png",
+      "copied_files": "block/tall_grass_top.png;block/tall_grass_top_n.png;block/tall_grass_top_s.png"
+    },
+    {
+      "task_name": "Torch",
+      "slug": "torch",
+      "area_count": "3",
+      "matched_material": "block/torch.png",
+      "copied_files": "block/torch.png;block/torch_n.png;block/torch_s.png"
+    },
+    {
+      "task_name": "Torch",
+      "slug": "torch",
+      "area_count": "3",
+      "matched_material": "block/torch/torch.png",
+      "copied_files": "block/torch/torch.png"
+    },
+    {
+      "task_name": "Tripwire Hook",
+      "slug": "tripwire_hook",
+      "area_count": "1",
+      "matched_material": "block/tripwire_hook.png",
+      "copied_files": "block/tripwire_hook.png;block/tripwire_hook_n.png;block/tripwire_hook_s.png"
+    },
+    {
+      "task_name": "Tube Coral",
+      "slug": "tube_coral",
+      "area_count": "1",
+      "matched_material": "block/tube_coral.png",
+      "copied_files": "block/tube_coral.png"
+    },
+    {
+      "task_name": "Tube Coral Block",
+      "slug": "tube_coral_block",
+      "area_count": "2",
+      "matched_material": "block/tube_coral_block.png",
+      "copied_files": "block/tube_coral_block.png;block/tube_coral_block_n.png;block/tube_coral_block_s.png"
+    },
+    {
+      "task_name": "Tube Coral Fan",
+      "slug": "tube_coral_fan",
+      "area_count": "1",
+      "matched_material": "block/tube_coral_fan.png",
+      "copied_files": "block/tube_coral_fan.png"
+    },
+    {
+      "task_name": "Tuff",
+      "slug": "tuff",
+      "area_count": "3",
+      "matched_material": "block/tuff.png",
+      "copied_files": "block/tuff.png;block/tuff_n.png;block/tuff_s.png"
+    },
+    {
+      "task_name": "Verdant Froglight",
+      "slug": "verdant_froglight",
+      "area_count": "1",
+      "matched_material": "block/verdant_froglight_side.png",
+      "copied_files": "block/verdant_froglight_side.png;block/verdant_froglight_side_n.png;block/verdant_froglight_side_s.png"
+    },
+    {
+      "task_name": "Verdant Froglight",
+      "slug": "verdant_froglight",
+      "area_count": "1",
+      "matched_material": "block/verdant_froglight_top.png",
+      "copied_files": "block/verdant_froglight_top.png;block/verdant_froglight_top_n.png;block/verdant_froglight_top_s.png"
+    },
+    {
+      "task_name": "Vines",
+      "slug": "vines",
+      "area_count": "2",
+      "matched_material": "block/vine.png",
+      "copied_files": "block/vine.png;block/vine_n.png;block/vine_s.png"
+    },
+    {
+      "task_name": "Warped Slab",
+      "slug": "warped_slab",
+      "area_count": "1",
+      "matched_material": "block/warped_planks.png",
+      "copied_files": "block/warped_planks.png;block/warped_planks_n.png;block/warped_planks_s.png"
+    },
+    {
+      "task_name": "Water",
+      "slug": "water",
+      "area_count": "2",
+      "matched_material": "block/water_flow.png",
+      "copied_files": "block/water_flow.png;block/water_flow_n.png"
+    },
+    {
+      "task_name": "Water",
+      "slug": "water",
+      "area_count": "2",
+      "matched_material": "block/water_overlay.png",
+      "copied_files": "block/water_overlay.png"
+    },
+    {
+      "task_name": "Water",
+      "slug": "water",
+      "area_count": "2",
+      "matched_material": "block/water_still.png",
+      "copied_files": "block/water_still.png;block/water_still_n.png"
+    },
+    {
+      "task_name": "Waxed Block of Copper",
+      "slug": "waxed_block_of_copper",
+      "area_count": "1",
+      "matched_material": "block/copper_block.png",
+      "copied_files": "block/copper_block.png;block/copper_block_n.png;block/copper_block_s.png"
+    },
+    {
+      "task_name": "Waxed Exposed Copper Grate",
+      "slug": "waxed_exposed_copper_grate",
+      "area_count": "1",
+      "matched_material": "block/exposed_copper_grate.png",
+      "copied_files": "block/exposed_copper_grate.png;block/exposed_copper_grate_n.png;block/exposed_copper_grate_s.png"
+    },
+    {
+      "task_name": "Waxed Exposed Copper Trapdoor",
+      "slug": "waxed_exposed_copper_trapdoor",
+      "area_count": "1",
+      "matched_material": "block/exposed_copper_trapdoor.png",
+      "copied_files": "block/exposed_copper_trapdoor.png;block/exposed_copper_trapdoor_n.png;block/exposed_copper_trapdoor_s.png"
+    },
+    {
+      "task_name": "White Bed",
+      "slug": "white_bed",
+      "area_count": "1",
+      "matched_material": "entity/bed/white.png",
+      "copied_files": "entity/bed/white.png;entity/bed/white_n.png;entity/bed/white_s.png"
+    },
+    {
+      "task_name": "White Concrete",
+      "slug": "white_concrete",
+      "area_count": "1",
+      "matched_material": "block/white_concrete.png",
+      "copied_files": "block/white_concrete.png;block/white_concrete_n.png;block/white_concrete_s.png"
+    },
+    {
+      "task_name": "White Concrete Powder",
+      "slug": "white_concrete_powder",
+      "area_count": "1",
+      "matched_material": "block/white_concrete_powder.png",
+      "copied_files": "block/white_concrete_powder.png;block/white_concrete_powder_n.png;block/white_concrete_powder_s.png"
+    },
+    {
+      "task_name": "White Stained Glass",
+      "slug": "white_stained_glass",
+      "area_count": "1",
+      "matched_material": "block/white_stained_glass.png",
+      "copied_files": "block/white_stained_glass.png;block/white_stained_glass_n.png;block/white_stained_glass_s.png"
+    },
+    {
+      "task_name": "White Terracotta",
+      "slug": "white_terracotta",
+      "area_count": "1",
+      "matched_material": "block/white_terracotta.png",
+      "copied_files": "block/white_terracotta.png;block/white_terracotta_n.png;block/white_terracotta_s.png"
+    },
+    {
+      "task_name": "White Wool",
+      "slug": "white_wool",
+      "area_count": "1",
+      "matched_material": "block/white_wool.png",
+      "copied_files": "block/white_wool.png;block/white_wool_n.png;block/white_wool_s.png"
+    },
+    {
+      "task_name": "Wither Skeleton Skull",
+      "slug": "wither_skeleton_skull",
+      "area_count": "1",
+      "matched_material": "entity/skeleton/wither_skeleton.png",
+      "copied_files": "entity/skeleton/wither_skeleton.png;entity/skeleton/wither_skeleton_n.png;entity/skeleton/wither_skeleton_s.png"
+    },
+    {
+      "task_name": "Yellow Stained Glass",
+      "slug": "yellow_stained_glass",
+      "area_count": "1",
+      "matched_material": "block/yellow_stained_glass.png",
+      "copied_files": "block/yellow_stained_glass.png;block/yellow_stained_glass_n.png;block/yellow_stained_glass_s.png"
+    },
+    {
+      "task_name": "Yellow Terrracotta",
+      "slug": "yellow_terracotta",
+      "area_count": "1",
+      "matched_material": "block/yellow_terracotta.png",
+      "copied_files": "block/yellow_terracotta.png;block/yellow_terracotta_n.png;block/yellow_terracotta_s.png"
+    }
+  ],
+  "unmatched": []
+}
